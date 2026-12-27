@@ -1,0 +1,104 @@
+# 12. Bhargava Stavanam
+
+Source: https://app.kashimoolamath.org/namana/kannada/bhargavastavanam · https://app.kashimoolamath.org/namana/english/bhargavastavanam
+Archived Dec 27, 2026.
+
+## Kannada
+
+||ಶ್ರೀಭಾರ್ಗವ ಸ್ತವನಮ್||
+ಭೃಗೂಣಾಂಕುಲೇಬ್ರಹ್ಮನಿಷ್ಠೇವರೇಣ್ಯೇ
+ಸದಾಯಜ್ಞನಿಷ್ಠೇಪರಾರ್ಥೈಕಲಕ್ಷ್ಯೇ|
+ಜನಿರ್ಯಸ್ಯವಿಷ್ಣೋರಭೂತ್ತಂದಯಾಲುಂ
+ಭಜೇಭಾರ್ಗವಂಭಕ್ತವಾತ್ಸಲ್ಯಪೂರ್ಣಮ್||೧||
+ಪರಂಬ್ರಹ್ಮಸತ್ಯಂವರಂವೇದಗಮ್ಯಂ
+ಪ್ರಸನ್ನಂಸತಾಂರಾಮಮಾನಂದಕಂದಮ್|
+ವಿಧೀಶಾದಿದೇವೈಸ್ಸದಾಪೂಜಿತಾಘ್ರಿಂ
+ಭಜೇಭಾರ್ಗವಂಭಕ್ತವಾತ್ಸಲ್ಯಪೂರ್ಣಮ್||೨||
+ಮುಖಂಸುಸ್ಮಿತಂಸುಂದರಂಫುಲ್ಲಪದ್ಮಂ
+ದಯಾಪೂರಿತಂಸುಪ್ರಸನ್ನಂತುನೇತ್ರಮ್|
+ಸುಖಂದಿವ್ಯಮಾಪ್ನೋತಿಯದ್ದರ್ಶನೇನ
+ಭಜೇಭಾರ್ಗವಂಭಕ್ತವಾತ್ಸಲ್ಯಪೂರ್ಣಮ್||೩||
+ಜಿತಸ್ತೇಜಸಾಸೂರ್ಯಕೋಟಿಪ್ರಕಾಶಃ
+ಜಿತೋಮನ್ಮಥೋರೂಪಲಾವಣ್ಯಕಾಂತ್ಯಾ|
+ತ್ರಿಲೋಕೀಸಲೀಲಂಜಿತಾಯೇನಶೌರ್ಯಾತ್
+ಭಜೆಭಾರ್ಗವಂಭಕ್ತವಾತ್ಸಲ್ಯಪೂರ್ಣಮ್||೪||
+ಮುನಿಂಮಾನನೀಯಂಪರಂಪೂಜನೀಯಂ
+ಸುರಂಸೇವನೀಯಂವರಂವರ್ಣನೀಯಮ್|
+ಗುರುಂಭಾವನೀಯಂಪದಂಪ್ರಾಪಣೀಯಂ
+ಭಜೇಭಾರ್ಗವಂಭಕ್ತವಾತ್ಸಲ್ಯಪೂರ್ಣಮ್||೫||
+ಪ್ರಿಯಂಬ್ರಾಹ್ಮಣಾನಾಂತಥಾಸಂಯಮೀನಾಂ
+ತಪಸ್ವೀಜನಾನಾಂಪರಂಧ್ಯೇಯತತ್ತ್ವಮ್|
+ಅನಾಥೈಕನಾಥಂಬಲಂದುರ್ಬಲಾನಾಂ
+ಭಜೇಭಾರ್ಗವಂಭಕ್ತವಾತ್ಸಲ್ಯಪೂರ್ಣಮ್||೬||
+ನೃಪಾಣಾಂಕುಠಾರೋಸತಾಂಬಾಧಕಾನಾಂ
+ಯತೀನಾಂಪ್ರಿಯೋಲೋಕಸದ್ಬೋಧಕಾನಾಮ್|
+ನತೇಭ್ಯೋಸದಾಮಂಗಲಂಯೋದದಾತಿ
+ಭಜೇಭಾರ್ಗವಂಭಕ್ತವಾತ್ಸಲ್ಯಪೂರ್ಣಮ್||೭||
+ಭೃಗುಣಾಮರೀಣಾಂಸದಾಗರ್ವಿತಾನಾಮ್
+ಕುಠಾರೋಽಸ್ಯಮೃತ್ಯುಃಪರೋಹೈಹಯಾನಾಮ್|
+ತಥಾಭೂಭೃತಾಂದುರ್ಮತೀನಾಂಖಲಾನಾಂ
+ಭಜೇಭಾರ್ಗವಂಭಕ್ತವಾತ್ಸಲ್ಯಪೂರ್ಣಮ್||೮||
+ನಿಧಿಂಸದ್ಗುಣಾನಾಂತಥಾಮಂಗಲಾನಾಂ
+ಪತಿಂಸಂಯಮೀನಾಂತಥಾನಿರ್ಜರಾಣಾಮ್|
+ಪ್ರಭುಂಬ್ರಾಹ್ಮಣಾನಾಂತಥಾಭಾರ್ಗವಾಣಾಮ್
+ಭಜೇಭಾರ್ಗವಂಭಕ್ತವಾತ್ಸಲ್ಯಪೂರ್ಣಮ್||೯||
+ರಮಾಮಂಗಲಾನಾಂಪ್ರದಾತ್ರೀವಿಧಾತ್ರೀ
+ಕುಠಾರೇಸ್ಥಿತಾಯಂಸದಾಸೇವಯಂತೀ|
+ಪ್ರಶಸ್ತಂಮುದಂವರ್ಣನಾತೀತಮಾಪ
+ಭಜೇಭಾರ್ಗವಂಭಕ್ತವಾತ್ಸಲ್ಯಪೂರ್ಣಮ್||೧೦||
+ಅಯಂಪೋಷಕೋಸರ್ವದಾಸಜ್ಜನಾನಾಂ
+ತಥಾಶಾಸಕೋಸಂತತಂದುರ್ಜನಾನಾಮ್|
+ಪ್ರಪನ್ನಾರ್ತಿನಾಶಂಹರಿಂತಂಮಹಾಂತಂ
+ಭಜೇಭಾರ್ಗವಂಭಕ್ತವಾತ್ಸಲ್ಯಪೂರ್ಣಮ್||೧೧||
+|| ಇತೀಶ್ರೀ ಮದ್ಸುಧೀಂದ್ರತೀರ್ಥಕೃತಂ
+ಶ್ರೀಭಾರ್ಗವ ಸ್ತವನಂಸಂಪೂರ್ಣಮ್||
+
+## English (Roman transliteration)
+
+|| BHARGAVA STAVANAM ||
+bhṛgūṇāṃ kule brahmaniṣṭhe vareṇye
+sadā yajñaniṣṭhe parārthaikalakṣye |
+janiryasya viṣṇorabhūttaṃ dayāluṃ
+bhaje bhārgavaṃ bhaktavātsalyapūrṇam ||1||
+paraṃ brahmasatyaṃ varaṃ vedagamyaṃ
+prasannaṃ satāṃ rāmamānandakandam |
+vidhīśādidevaissadāpūjitāghriṃ
+bhaje bhārgavaṃ bhaktavātsalyapūrṇam ||2||
+mukhaṃ susmitaṃ sundaraṃ phullapadmaṃ
+dayāpūritaṃ suprasannaṃ tu netram |
+sukhaṃ divyamāpnoti yaddarśanena
+bhaje bhārgavaṃ bhaktavātsalyapūrṇam ||3||
+jitastejasā sūryakoṭiprakāśaḥ
+jito manmatho rūpalāvaṇyakāntyā |
+trilokīsalīlaṃ jitā yena śauryāt
+bhaje bhārgavaṃ bhaktavātsalyapūrṇam ||4||
+muniṃ mānanīyaṃ paraṃ pūjanīyaṃ
+suraṃ sevanīyaṃ varaṃ varṇanīyam |
+guruṃ bhāvanīyaṃ padaṃ prāpaṇīyaṃ
+bhaje bhārgavaṃ bhaktavātsalyapūrṇam ||5||
+priyaṃ brāhmaṇānāṃ tathā saṃyamīnāṃ
+tapasvījanānāṃ paraṃ dhyeyatattvam |
+anāthaikanāthaṃ balaṃ durbalānāṃ
+bhaje bhārgavaṃ bhaktavātsalyapūrṇam ||6||
+nṛpāṇāṃ kuṭhāro satāṃ bādhakānāṃ
+yatīnāṃ priyo loka sadbodhakānām |
+natebhyo sadāmaṅgalaṃ yo dadāti
+bhaje bhārgavaṃ bhaktavātsalyapūrṇam ||7||
+bhṛguṇāmarīṇāṃ sadā garvitānām
+kuṭhāro'sya mṛtyuḥ paro haihayānām |
+tathā bhūbhṛtāṃ durmatīnāṃ khalānāṃ
+bhaje bhārgavaṃ bhaktavātsalyapūrṇam ||8||
+nidhiṃ sadguṇānāṃ tathā maṅgalānāṃ
+patiṃ saṃyamīnāṃ tathā nirjarāṇām |
+prabhuṃ brāhmaṇānāṃ tathā bhārgavāṇām
+bhaje bhārgavaṃ bhaktavātsalyapūrṇam ||9||
+ramā maṅgalānāṃ pradātrī vidhātrī
+kuṭhāre sthitā yaṃ sadā sevayantī |
+praśastaṃ mudaṃ varṇanātītamāpa
+bhaje bhārgavaṃ bhaktavātsalyapūrṇam ||10||
+ayaṃ poṣako sarvadā sajjanānāṃ
+tathā śāsako santataṃ durjanānām |
+prapannārtināśaṃ hariṃ taṃ mahāntaṃ
+bhaje bhārgavaṃ bhaktavātsalyapūrṇam ||11||
+|| itī śrī mad sudhīndra tīrtha kṛtaṃ
+śrī bhārgava stavanaṃ sampūrṇam ||

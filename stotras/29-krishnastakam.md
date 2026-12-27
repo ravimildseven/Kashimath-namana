@@ -1,0 +1,88 @@
+# 29. Krishna Ashtakam
+
+Source: https://app.kashimoolamath.org/namana/kannada/krishnastakam · https://app.kashimoolamath.org/namana/english/krishnastakam
+Archived Dec 27, 2026.
+
+## Kannada
+
+||ಶ್ರೀಕೃಷ್ಣಾಷ್ಟಕಮ್||
+ರಮಾರಾಮಾರಾಮಂಪರಮರಮಣೀಯಂಮುರಹರಂ
+ಪುರಾರಾತೀಂದ್ರಾದಿಪ್ರವರಸುರಸಂಪ್ರಾರ್ಥಿತಕರಮ್|
+ಧರಾಸಂಭಾರಾತಿಪ್ರವರಸುರವೈರಿಕ್ಷಯಕರಂ
+ಭಜೇರಾಧಾಕೃಷ್ಣಂಜಲಧರಶರೀರಂಸುರವರಮ್||೧||
+ಸದಾನಂದಂನಂದಾತ್ಮಜಮಸುರಸಂದೋಹದಹನಂ
+ಸದಾನಂದಾನಂದಾರ್ಚಿತಚರಣನಾಗೇಂದ್ರದಮನಮ್|
+ಸದಾನಂದಾನಂದಂವದನಜಿತರಾಕಾಶಶಧರಂ
+ಭಜೇಮಾಯಾಕೃಷ್ಣಂಕಪಟಮನುಜಾಕಾರರುಚಿರಮ್||೨||
+ಶಿಶುಕ್ರೀಡಾವ್ಯಾಪಾದಿತಖಲಬಕಾರಿಷ್ಟಶಕಟಂ
+ಅನಾಯಾಸಾಯತ್ನಾಹತವೃಷತೃಣಾವರ್ತವಿಕಟಮ್|
+ಅಘಾರಿಂಚಾಣೂರಪ್ರಹರಣಯಮಂಧೇನುಕಹರಂ
+ಭಜೇಲೀಲಾಕೃಷ್ಣಂದನುಜಶಿಖರೀಭೇದಬಿದುರಮ್||೩||
+ವ್ರಜೇಶ್ರೀಕಾಲಿಂದೀವಿಮಲಪುಲಿನೇಗೋಪಲಲನಾ-
+ಲಲಾಮೋತ್ಫುಲ್ಲಾಬ್ಜಾಯತನಯನಮಾಲಾವಲಯಿತಮ್|
+ಸ್ವಲೀಲಾಪಾಂಗಾಲೋಕನಸುರವಧೂಮಾನಸಹರಂ
+ಭಜೇಗೋಪೀಕೃಷ್ಣಂಸ್ಮರಸಮರವೇಷಂನೃಪವರಮ್||೪||
+ಸುರೇಂದ್ರಾರ್ಚಾಭಂಗಕ್ರುಧಿತದಿವಿಷತ್ಪಾಲವಿಹಿತಂ
+ಮಹದ್ವರ್ಷತ್ರಸ್ತವ್ರಜನಿಲಯಗೋಪಾರ್ತಿಹರಣೇ|
+ಸ್ವಹಸ್ತಾಂಗುಲ್ಯತ್ಪಾಟಿತಕಠಿಣಗೋವರ್ಧನಧರಂ
+ಭಜೇಶ್ರೀಮತ್ಕೃಷ್ಣಂಶಮಿತಜನತಾತಾಪನಿಕರಮ್||೫||
+ದಯಾಂಬೋಧಿಂಪಾದಾಂಬುಜಭಜಕಬಂಧುಂಗುಣನಿಧಿಂ
+ಸ್ವವೇಣುಧ್ವಾನಾನಂದಿತವಿಬುಧಮೌದಾರ್ಯಜಲಧಿಮ್|
+ಧರಿತ್ರೀನಾಕಾಧೋಭುವನಭವಶಾತೋತ್ಕರಕರಂ
+ಭಜೇರಾಜತ್ಕೃಷ್ಣಂಯದುಕುಲವರೇಣ್ಯಂಬುಧವರಮ್||೬||
+ಪ್ರಲಂಭಘ್ನಾಕ್ರೂರಪ್ರವರಸಹಿತಂಗೌರವಸನಂ
+ಶುಭದ್ವೇಷೀಂದ್ರಾರಿಪ್ರಬಲಖಲಕಂಸಪ್ರಮಥನಮ್|
+ಪ್ರಸೂತಾತಕ್ಲೇಷಪ್ರಶಮಮುದಿತಂಸದ್ಭಯಹರಂ
+ಭಜೇಭೂಭೃತ್ಕೃಷ್ಣಂವಧಿತಶಿಶುಪಾಲಂಧೃತಿಧರಮ್||೭||
+ಲಸತ್ದ್ವಾರಾವತ್ಯಾಂಮಣಿಮಯಸುವರ್ಣಾಸನಗತಂ
+ನಿಜೇಷ್ಟಾಷ್ಟಸ್ತ್ರೀವೇಷ್ಟೀತಮವಿತಪಾಂಡೂದ್ಭವನುತಮ್|
+ಸ್ಪುರದ್ಧಾರಂಧೀರಂವಿಮಲಗುಣಗಂಭೀರಮಮರಂ
+ಭಜೇಲಕ್ಷ್ಮೀಕೃಷ್ಣಂಪ್ರಮುದಿತಸುದಾಮಪ್ರಿಯಕರಮ್||೮||
+ಕಾಶೀಮಠೀಯಭುವನೇಂದ್ರಯತೀಂದ್ರವಂದ್ಯ
+ಪಾದಾಬ್ಜಶಿಷ್ಯವರದೇಂದ್ರಯತೀಪ್ರಣೀತಮ್|
+ಕೃಷ್ಣಾಷ್ಟಕಂದ್ರುತಫಲಂನಿಯಮೇನಭಕ್ತ್ಯಾ
+ಪ್ರಾಪ್ನೋತ್ಯಭೀಪ್ಸಿತಸುಖಂಪ್ರಪಠನ್ಸುಭಕ್ತಃ||೯||
+|| ಇತೀಶ್ರೀವರದೇಂದ್ರತೀರ್ಥಕೃತಂ
+ಶ್ರೀಕೃಷ್ಣಾಷ್ಟಕಂಸಂಪೂರ್ಣಮ್||
+
+## English (Roman transliteration)
+
+|| śrīkṛṣṇāṣṭakam ||
+ramārāmārāmaṃ paramaramaṇīyaṃ muraharaṃ
+purārātīṃdrādi pravarasurasaṃprārthitakaram |
+dharāsaṃbhārātipravarasuravairikṣayakaraṃ
+bhaje rādhākṛṣṇaṃ jaladharaśarīraṃ suravaram ||1||
+sadānaṃdaṃ naṃdātmajamasurasaṃdohadahanaṃ
+sadānaṃdānaṃdārcitacaraṇanāgeṃdradamanam |
+sadānaṃdānaṃdaṃ vadanajitarākāśaśadharaṃ
+bhaje māyākṛṣṇaṃ kapaṭamanujākāraruciram ||2||
+śiśukrīḍāvyāpāditakhalabakāriṣṭaśakaṭaṃ
+anāyāsāyatnāhatavṛṣatṛṇāvartavikaṭam |
+aghāriṃ cāṇūrapraharaṇayamaṃ dhenukaharaṃ
+bhaje līlākṛṣṇaṃ danujaśikharībhedabiduram ||3||
+vraje śrīkāliṃdīvimalapuline gopalalanā-
+lalāmotphullābjāyatanayanamālāvalayitum |
+svalīlāpāṃgālokanasuravadhūmānasaharaṃ
+bhaje gopīkṛṣṇaṃ smarasamaraveṣaṃ nṛpavaram ||4||
+sureṃdrārcābhaṃgakrudhitadiviṣatpālavihitaṃ
+mahadvarṣatrastavrajanilayagopārtiharaṇe |
+svahastāṃgulyatpāṭitakaṭhiṇagovardhanadharaṃ
+bhaje śrīmat kṛṣṇaṃ śamitajanatātāpanikaram ||5||
+dayāṃbodhiṃ pādāṃbujabhajakabaṃdhuṃ guṇanidhiṃ
+svaveṇudhvānānaṃditavibudhamaudāryajaladhim |
+dharitrīnākādhobhuvanabhavaśātotkarakaraṃ
+bhajerājat kṛṣṇaṃ yadukulavareṇyaṃ budhavaram ||6||
+pralaṃbhaghnākrūrapravarasahitaṃ gauravasanaṃ
+śubhadveṣīṃdrāriprabalakhalakaṃsapramathanam |
+prasūtātakleṣapraśamamuditaṃ sadbhayaharaṃ
+bhaje bhūbhṛt kṛṣṇaṃ vadhitaśiśupālaṃ dhṛtidharam ||7||
+lasatdvārāvatyāṃ maṇimayasuvarṇāsanagataṃ
+nijeṣṭāṣṭastrīveṣṭītamavitapaṃḍūdbhavanutam |
+spuraddhāraṃ dhīraṃ vimalaguṇagaṃbhīramamaraṃ
+bhaje lakṣmīkṛṣṇaṃ pramuditasudāmapriyakaram||8||
+kāśīmaṭhīyabhuvaneṃdra yatīṃdravaṃdya
+pādābjaśiṣyavaradeṃdra yatīpraṇītam |
+kṛṣṇāṣṭakaṃ drutaphalaṃ niyamenabhaktyā
+prāpnotyabhīpsitasukhaṃ prapaṭhan subhaktaḥ ||9||
+|| itī śrī varadeṃdratīrthakṛtaṃ
+śrīkṛṣṇāṣṭakaṃ saṃpūrṇam ||

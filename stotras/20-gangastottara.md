@@ -1,0 +1,254 @@
+# 20. Ganga Shatottara
+
+Source: https://app.kashimoolamath.org/namana/kannada/gangastottara · https://app.kashimoolamath.org/namana/english/gangastottara
+Archived Dec 27, 2026.
+
+## Kannada
+
+||ಶ್ರೀಗಂಗಾಷ್ಟೋತ್ತರಶತನಾಮಾವಳಿಃ||
+ಓಂಶ್ರೀ
+ಗಂಗಾಯೈನಮಃ|
+ಶಿವಾಯೈನಮಃ|
+ಶಿವದಾಯೈನಮಃ|
+ವಿಶ್ವಾಯೈನಮಃ|
+ಯಮುನಾಯೈನಮಃ|
+ದೇವತಾಯೈನಮಃ|
+ಭೇಷಜಮೂರ್ತಯೇನಮಃ|
+ನರ್ಮದಾಯೈನಮಃ|
+ಭೋಗದಾಯೈನಮಃ|
+ಭೋಗಿನ್ಯೈನಮಃ||೧೦||
+ಓಂಶ್ರೀ
+ಮಂದಾಕಿನ್ಯೈನಮಃ|
+ಸ್ವರ್ಗದಾಯೈನಮಃ|
+ಭದ್ರಾಯೈನಮಃ|
+ತೇಜಸ್ವಿನ್ಯೈನಮಃ|
+ನಂದಾಯೈನಮಃ|
+ಗೋದಾವರ್ಯೈನಮಃ|
+ರೇವತ್ಯೈನಮಃ|
+ಸರಸ್ವತ್ಯೈನಮಃ|
+ಬೃಹತ್ಯೈನಮಃ|
+ನಾರಾಯಣ್ಯೈನಮಃ||೨೦||
+ಓಂಶ್ರೀ
+ಲೋಕಧರಾಯೈನಮಃ|
+ನೇತ್ರಾವತ್ಯೈನಮಃ|
+ಮಿತ್ರಾಯೈನಮಃ|
+ನಂದಿನ್ಯೈನಮಃ|
+ಕಾವೇರ್ಯೈನಮಃ|
+ಶಿವಾಮೃತಾಯನಮಃ|
+ಸುದೃಶಾಯೈನಮಃ|
+ಶಾಂತಾಯೈನಮಃ|
+ವರಿಷ್ಠಾಯೈನಮಃ|
+ವರದಾಯೈನಮಃ||೩೦||
+ಓಂಶ್ರೀ
+ಉಮಾಯೈನಮಃ|
+ಸುಖದಾಯೈನಮಃ|
+ಸಂಜೀವಿನ್ಯೈನಮಃ|
+ಬ್ರಹ್ಮಿಷ್ಠಾಯೈನಮಃ|
+ಕೃಷ್ಣಾಯೈನಮಃ|
+ದುರಿತಹರಾಯೈನಮಃ|
+ಪ್ರಣತಾರ್ತಿಹರಾಯೈನಮಃ|
+ಜಗನ್ಮಾತ್ರೇನಮಃ|
+ಮಂಗಲಾಯೈನಮಃ|
+ಶರಣಾಗತಪಾಲನರತಾಯೈನಮಃ||೪೦||
+ಓಂಶ್ರೀ
+ನಿರ್ಲೇಪಾಯೈನಮಃ|
+ದಕ್ಷಾಯೈನಮಃ|
+ಮೋಕ್ಷದಾಯೈನಮಃ|
+ಪರಾತ್ಪರಾಯೈನಮಃ|
+ಮೂಲಪ್ರಕೃತಯೇನಮಃ|
+ನಿರ್ಮಲಾಯೈನಮಃ|
+ಹರಾಯೈನಮಃ|
+ಅಭೀಷ್ಟದಾಯೈನಮಃ|
+ಜಹ್ನುಕನ್ಯಾಯೈನಮಃ|
+ಹರಿಪಾದೋದ್ಭವಾಯೈನಮಃ||೫೦||
+ಓಂಶ್ರೀ
+ಭಾಗೀರಥ್ಯೈನಮಃ|
+ತುಂಗಾಯೈನಮಃ|
+ಕಲ್ಮಷಹರಾಯೈನಮಃ|
+ದೋಷದೂರಾಯೈನಮಃ|
+ಪುಣ್ಯದಾಯೈನಮಃ|
+ಶುಭ್ರವರ್ಣಾಯೈನಮಃ|
+ತ್ರಿನೇತ್ರಾಯೈನಮಃ|
+ಭೀಷ್ಮಮಾತ್ರೇನಮಃ|
+ಮೋಹಹರಾಯೈನಮಃ|
+ಸುರತರಂಗಿಣ್ಯೈನಮಃ||೬೦||
+ಓಂಶ್ರೀ
+ಸ್ತುತಾಯೈನಮಃ|
+ಪ್ರಣತಾಯೈನಮಃ|
+ಶುಭಾಯೈನಮಃ|
+ಪ್ರಸನ್ನಾಯೈನಮಃ|
+ಭವಹರಾಯೈನಮಃ|
+ಮಹೇಶಮೌಲಿಮಾಲಾಯೈನಮಃ|
+ದೇವ್ಯೈನಮಃ|
+ಪೂರ್ಣಕಾಮಾಯೈನಮಃ|
+ಕಾಮಿತದಾಯೈನಮಃ|
+ವಂದ್ಯಾಯೈನಮಃ||೭೦||
+ಓಂಶ್ರೀ
+ರಮಾಯೈನಮಃ|
+ಅಮಿತಾಯೈನಮಃ|
+ಪ್ರಿಯಾಯೈನಮಃ|
+ವರಾಯೈನಮಃ|
+ದಯಾಪೂರ್ಣಾಯೈನಮಃ|
+ಸುಶೀಲಾಯೈನಮಃ|
+ಕಾಂತಾಯೈನಮಃ|
+ಜಗದಂಬಾಯೈನಮಃ|
+ಪರಾಯೈನಮಃ|
+ಪಾವನಾಯೈನಮಃ||೮೦||
+ಓಂಶ್ರೀ
+ಸತ್ಯಾಯೈನಮಃ|
+ನಿತ್ಯಾಯೈನಮಃ|
+ಮುದಿತಾಯೈನಮಃ|
+ಮಾನ್ಯಾಯೈನಮಃ|
+ಮಾನಿತಾಯೈನಮಃ|
+ಕೀರ್ತಿತಾಯೈನಮಃ|
+ಶೈಲಜಾಯೈನಮಃ|
+ತಾರಿಣ್ಯೈನಮಃ|
+ಅಭಿರಾಮಾಯೈನಮಃ|
+ಮನೋಹರಾಯೈನಮಃ||೯೦||
+ಓಂಶ್ರೀ
+ತಾಪಹಾರಿಣ್ಯೈನಮಃ|
+ತಾಪಸಾಶ್ರಿತಾಯೈನಮಃ|
+ಓಜಸ್ವಿನ್ಯೈನಮಃ|
+ತಪಸ್ವಿನ್ಯೈನಮಃ|
+ಭಕ್ತಿದಾಯೈನಮಃ|
+ಸಿದ್ಧಾಯೈನಮಃ|
+ಸಿದ್ಧಿದಾಯೈನಮಃ|
+ಪರಮಾಯೈನಮಃ|
+ದುರ್ಗತಿಹರಾಯೈನಮಃ|
+ದಶಪಾಪಹರಾಯೈನಮಃ||೧೦೦||
+ಓಂಶ್ರೀ
+ಪೂಜಿತಾಯೈನಮಃ|
+ಶುಭದಾಯೈನಮಃ|
+ಶ್ರೀತಾಯೈನಮಃ|
+ಸಂತುಷ್ಟಾಯೈನಮಃ|
+ಪುಷ್ಟಾಯೈನಮಃ|
+ಕ್ಲೇಶಹರಾಯೈನಮಃ|
+ಜಗದಾಧಾರಾಯೈನಮಃ|
+ಸರ್ವಸಿದ್ಧಿಪ್ರದಾಯೈನಮಃ||೧೦೮||
+|| ಇತಿಶ್ರೀಮದ್ಸುಧೀಂದ್ರತೀರ್ಥಕೃತಂ
+ಶ್ರೀಗಂಗಾಷ್ಟೋತ್ತರಶತನಾಮಾವಳಿಃಸಂಪೂರ್ಣಮ್||
+
+## English (Roman transliteration)
+
+|| śrī gaṃgāṣṭottara śatanāmāvaḻi||
+oṃśrī
+gaṃgāyai namaḥ |
+śivāyai namaḥ |
+śivadāyai namaḥ |
+viśvāyai namaḥ |
+yamunāyai namaḥ |
+devatāyai namaḥ |
+bheṣajamūrtaye namaḥ |
+narmadāyai namaḥ |
+bhogadāyai namaḥ |
+bhoginyai namaḥ ||10||
+oṃśrī
+maṃdākinyai namaḥ |
+svargadāyai namaḥ |
+bhadrāyai namaḥ |
+tejasvinyai namaḥ |
+naṃdāyai namaḥ |
+godāvaryai namaḥ |
+revatyai namaḥ |
+sarasvatyai namaḥ |
+bṛhatyai namaḥ |
+nārāyaṇyai namaḥ ||20||
+oṃśrī
+lokadharāyai namaḥ |
+netrāvatyai namaḥ |
+mitrāyai namaḥ |
+naṃdinyai namaḥ |
+kāveryai namaḥ |
+śivāmṛtāya namaḥ |
+sudṛśāyai namaḥ |
+śāṃtāyai namaḥ |
+variṣṭhāyai namaḥ |
+varadāyai namaḥ ||30||
+oṃśrī
+umāyai namaḥ |
+sukhadāyai namaḥ |
+saṃjīvinyai namaḥ |
+brahmiṣṭhāyai namaḥ |
+kṛṣṇāyai namaḥ |
+duritaharāyai namaḥ |
+praṇatārtiharāyai namaḥ |
+jaganmātre namaḥ |
+maṃgalāyai namaḥ |
+śaraṇāgatapālanaratāyai namaḥ ||40||
+oṃśrī
+nirlepāyai namaḥ |
+dakṣāyai namaḥ |
+mokṣadāyai namaḥ |
+parātparāyai namaḥ |
+mūlaprakṛtaye namaḥ |
+nirmalāyai namaḥ |
+harāyai namaḥ |
+abhīṣṭadāyai namaḥ |
+jahnu kanyāyai namaḥ |
+haripādodbhavāyai namaḥ ||50||
+oṃśrī
+bhāgīrathyai namaḥ |
+tuṃgāyai namaḥ |
+kalmaṣaharāyai namaḥ |
+doṣadūrāyai namaḥ |
+puṇyadāyai namaḥ |
+śubhravarṇāyai namaḥ |
+trinetrāyai namaḥ |
+bhīṣmamātre namaḥ |
+mohaharāyai namaḥ |
+surataraṃgiṇyai namaḥ ||60||
+oṃśrī
+stutāyai namaḥ |
+praṇatāyai namaḥ |
+śubhāyai namaḥ |
+prasannāyai namaḥ |
+bhavaharāyai namaḥ |
+maheśamaulimālāyai namaḥ |
+devyai namaḥ |
+pūrṇakāmāyai namaḥ |
+kāmitadāyai namaḥ |
+vaṃdyāyai namaḥ ||70||
+oṃśrī
+ramāyai namaḥ |
+amitāyai namaḥ |
+priyāyai namaḥ |
+varāyai namaḥ |
+dayāpūrṇāyai namaḥ |
+suśīlāyai namaḥ |
+kāṃtāyai namaḥ |
+jagadaṃbāyai namaḥ |
+parāyai namaḥ |
+pāvanāyai namaḥ ||80||
+oṃśrī
+satyāyai namaḥ |
+nityāyai namaḥ |
+muditāyai namaḥ |
+mānyāyai namaḥ |
+mānitāyai namaḥ |
+kīrtitāyai namaḥ |
+śailajāyai namaḥ |
+tāriṇyai namaḥ |
+abhirāmāyai namaḥ |
+manoharāyai namaḥ ||90||
+oṃśrī
+tāpahāriṇyai namaḥ |
+tāpasāśritāyai namaḥ |
+ojasvinyai namaḥ |
+tapasvinyai namaḥ |
+bhaktidāyai namaḥ |
+siddhāyai namaḥ |
+siddhidāyai namaḥ |
+paramāyai namaḥ |
+durgatiharāyai namaḥ |
+daśapāpaharāyai namaḥ ||100||
+oṃśrī
+pūjitāyai namaḥ |
+śubhadāyai namaḥ |
+śrītāyai namaḥ |
+saṃtuṣṭāyai namaḥ |
+puṣṭāyai namaḥ |
+kleśaharāyai namaḥ |
+jagadādhārāyai namaḥ |
+sarvasiddhi pradāyai namaḥ ||108||
+|| iti śrīmad sudhīṃdra tīrtha kṛtaṃ
+śrīgaṃgāṣṭottara śatanāmāvaḻiḥ saṃpūrṇam ||

@@ -1,0 +1,54 @@
+# 1. Aparadha Stotram
+
+Source: https://app.kashimoolamath.org/namana/kannada/aparadha · https://app.kashimoolamath.org/namana/english/aparadha
+Archived Dec 27, 2026.
+
+## Kannada
+
+|| ಅಪರಾಧ ಕ್ಷಮಾಪಣ ಸ್ತೋತ್ರಮ್||
+ಶ್ರೀವ್ಯಾಸ ರಾಘವ ನೃಸಿಂಹ ಹರೇ ಮುರಾರೇ
+ಕಾಶೀಮಠಾಧಿಪತಿ ಸಂತತ ಪೂಜಿತಾಂಘ್ರೇ|
+ಭಕ್ತ್ಯಾ ಸಮಸ್ತ ಭಜಕಾಃ ಶರಣಂ ಪ್ರಯಾಮಃ
+ಕಾರುಣ್ಯಪೂರ್ಣ ಪರಿಪಾಹಿ ಕೃತಾಪರಾಧಾನ್||೧||
+ಕೃತಂ ಬಹುವಿಧಂ ಪಾಪಂ
+ಜ್ಞಾನತೋಽಜ್ಞಾನತಸ್ತಥಾ|
+ಅಕ್ಷಮ್ಯಮಪಿ ತತ್ಸರ್ವಂ
+ಕ್ಷಮ್ಯತಾಂ ನತವತ್ಸಲ||೨||
+ದೀನಾವಯಂ ದೀನನಾಥ
+ಪ್ರಪನ್ನಾಽಭಯದೋಭವ|
+ಗತ್ಯಂತರ ಮಪಶ್ಯಂತಃ
+ಪ್ರಪನ್ನಾಃಸ್ಮಃ ದಯಾಂಕುರು||೩||
+ಭಕ್ತ್ಯಾತ್ವಾಂ ಶರಣಂ ಯಾಮಃ
+ಶರಣಾಗತವತ್ಸಲ|
+ಪಾಪೌಘಾದುದ್ಧರ ಶ್ರೀಶ
+ಪಿತೇವ ಪರಿಪಾಲಯ||೪||
+ಶ್ರೀವ್ಯಾಸ ಭಗವನ್ ವಂದೇ
+ಸ್ವೀಕಾರ್ಯಾರಾಧನಾ ಮಮ|
+ಅಲ್ಪಾಪಿ ಶ್ರದ್ಧಯಾ ದೇವ
+ಕೃತಾ ಭಕ್ತ್ಯಾ ಯಥಾಮತಿ||೫||
+|| ಇತಿ ಅಪರಾಧ ಕ್ಷಮಾಪಣ ಸ್ತೋತ್ರಂ ||
+
+## English (Roman transliteration)
+
+|| aparādhakṣamāpaṇastotram||
+śrīvyāsarāghavanṛsiṃhaharemurāre
+kāśīmaṭhādhipatisaṃtatapūjitāṃghre|
+bhaktyāsamastabhajakāḥśaraṇaṃprayāmaḥ
+kāruṇyapūrṇaparipāhikṛtāparādhān||1||
+kṛtaṃbahuvidhaṃpāpaṃ
+jñānato’jñānatastathā|
+akṣamyamapitatsarvaṃ
+kṣamyatāṃnatavatsala||2||
+dīnāvayaṃdīnanātha
+prapannā’bhayadobhava|
+gatyantaramapaśyantaḥ
+prapannāḥsmaḥdayāṃkuru||3||
+bhaktyātvāṃśaraṇaṃyāmaḥ
+śaraṇāgatavatsala|
+pāpaughāduddharaśrīśa
+pitevaparipālaya||4||
+śrīvyāsabhagavanvaṃde
+svīkāryārādhanāmama|
+alpāpiśraddhayādeva
+kṛtābhaktyāyathāmati||5||
+|| iti aparādhakṣamāpaṇa stotraṃsaṃpūrṇam||

@@ -1,0 +1,94 @@
+# 53. Sudhindra Navakam
+
+Source: https://app.kashimoolamath.org/namana/kannada/sudhindranavakam · https://app.kashimoolamath.org/namana/english/sudhindranavakam
+Archived Dec 27, 2026.
+
+## Kannada
+
+|| ಶ್ರೀಸುಧೀಂದ್ರನವಕಮ್||
+ವ್ಯಾಸಾಶ್ರಮೇಸ್ಥಿತಂಪೂತಂ
+ವಾಸವೀಸುತಸುಪ್ರಿಯಮ್ |
+ಶಾಂತಂ ಮಂದಸ್ಮಿತಂದಿವ್ಯಂ
+ಶ್ರೀಸುಧೀಂದ್ರಗುರುಂಭಜೇ ||೧ ||
+ಪಾರಾಶರಪದೇಭೃಂಗಂ
+ಪಾರಾಶರಸ್ತುತಿಪ್ರಿಯಮ್ |
+ಪಾರಾಶರಾರ್ಚಕಂ ಭಕ್ತಂ
+ಶ್ರೀಸುಧೀಂದ್ರಗುರುಂಭಜೇ ||೨||
+ಭೂಸುರೈಃ ಸೇವಿತಂನಿತ್ಯಂ
+ಭಕ್ತಪಾಲನಸದ್ವ್ರತಮ್ |
+ಶ್ರೀರಾಮಪೂಜನಾಸಕ್ತಂ
+ಶ್ರೀಸುಧೀಂದ್ರಗುರುಂಭಜೇ ||೩||
+ನೃಸಿಂಹಸೇವನೇನಿಷ್ಠಂ
+ಸುಕೃತೀಂದ್ರಕರೋದ್ಭವಮ್ |
+ನೃಸಿಂಹೋಪಾಸಕೇಜ್ಯೇಷ್ಠಂ
+ಶ್ರೀಸುಧೀಂದ್ರಗುರುಂಭಜೇ ||೪||
+ಶ್ರೀಭಾಗವತವಕ್ತಾರಂ
+ಶ್ರೀಶಭಕ್ತಾನುರಾಗಿಣಮ್ |
+ಶ್ರೀನಾಥಂತುಷ್ಯತೇಸತ್ಯಂ
+ತಂಸುಧೀಂದ್ರಗುರುಂಭಜೇ ||೫||
+ಸಂಯಮೀಂದ್ರಸ್ತುತಂಶುದ್ಧಂ
+ಸಂಯಮೀಕುಲಶೇಖರಮ್ |
+ಸಂಯಮಿನಂ ಚ ಯೋಗೀಂದ್ರಂ
+ಶ್ರೀಸುಧೀಂದ್ರಗುರುಂಭಜೇ ||೬||
+ಅಲಂಕಾರಪ್ರಿಯೋವಿಷ್ಣುಃ
+ಅರ್ಚಿತಃಕುಸುಮೈರ್ಮುದಾ |
+ವಂದಿತಃ ಸತತಂ ಯೇನ
+ತಂಸುಧೀಂದ್ರಗುರುಂಭಜೇ ||೭||
+ಕೃತಂಪಂಚಶತಂಶ್ಲೋಕಂ
+ನಿರ್ಮಿತಂವ್ಯಾಸಮಂದಿರಮ್ |
+ದರ್ಶಿತಂಯೇನಸನ್ಮಾರ್ಗಂ
+ತಂಸುಧೀಂದ್ರಗುರುಂಭಜೇ ||೮||
+ಸದಾನಂದಃ ಪ್ರಭುರ್ವ್ಯಾಸಃ
+ಸದಾ ಯೇನ ಸುಪೂಜಿತಃ |
+ಸದಾಶಿವಂ ಚ ದಾತಾರಂ
+ತಂಸುಧೀಂದ್ರಗುರುಂಭಜೇ ||೯||
+ಗಿರೀಶೇನ ಕೃತಂ ಸ್ತೋತ್ರಂ
+ಸದ್ಗುರೋಶ್ಚರಣಾರ್ಪಿತಮ್ |
+ಅನೇನ ಪ್ರೀಯತಾಂ ದೇವಃ
+ಸುಧೀಂದ್ರಹೃದಿಸಂಸ್ಥಿತಃ ||
+|| ಶ್ರೀಸುಧೀಂದ್ರನವಕಮಂ ಸಂಪೂರ್ಣಮ್||
+
+## English (Roman transliteration)
+
+|| śrīsudhīṃdranavakam ||
+vyāsāśramesthitampūtaṃ
+vāsavīsutasupriyam |
+śāṃtaṃ maṃdasmitandivyaṃ
+śrīsudhīṃdraguruṃbhaje ||1 ||
+pārāśarapadebhṛṃgaṃ
+pārāśarastutipriyam |
+pārāśarārcakaṃ bhaktaṃ
+śrīsudhīṃdraguruṃbhaje ||2||
+bhūsuraiḥ sevitaṃnityaṃ
+bhaktapālanasadvratam |
+śrīrāmapūjanāsaktaṃ
+śrīsudhīṃdraguruṃbhaje ||3||
+nṛsiṃhasevaneniṣṭhaṃ
+sukṛtīṃdrakarodbhavam |
+nṛsiṃhopāsakejyeṣṭhaṃ
+śrīsudhīṃdraguruṃbhaje ||4||
+śrībhāgavatavaktāraṃ
+śrīśabhaktānurāgiṇam |
+śrīnāthaṃtuṣyatesatyaṃ
+taṃsudhīṃdraguruṃbhaje ||5||
+saṃyamīṃdrastutaṃśuddhaṃ
+saṃyamīkulaśekharam |
+saṃyaminaṃ ca yogīṃdraṃ
+śrīsudhīṃdraguruṃbhaje ||6||
+alaṃkārapriyoviṣṇuḥ
+arcitaḥkusumairmudā |
+vaṃditaḥ satataṃ yena
+taṃsudhīṃdraguruṃbhaje ||7||
+kṛtaṃpaṃcaśataṃślokaṃ
+nirmitaṃvyāsamaṃdiram |
+darśitaṃyenas anmārgaṃ
+taṃsudhīṃdraguruṃbhaje ||8||
+sadānaṃdaḥ prabhurvyāsaḥ
+sadā yena supūjitaḥ |
+sadāśivaṃ ca dātāraṃ
+taṃsudhīṃdraguruṃbhaje ||9||
+girīśena kṛtaṃ stotraṃ
+sadguroścaraṇārpitam |
+anena prīyatāṃ devaḥ
+sudhīṃdrahṛdisaṃsthitaḥ ||
+|| śrīsudhīṃdranavakamaṃ saṃpūrṇam||

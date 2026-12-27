@@ -1,0 +1,1210 @@
+# 63. Veda Vyasa Sahasranama
+
+Source: https://app.kashimoolamath.org/namana/kannada/vedavyasasahasranama · https://app.kashimoolamath.org/namana/english/vedavyasasahasranama
+Archived Dec 27, 2026.
+
+## Kannada
+
+||ಶ್ರೀವೇದವ್ಯಾಸಸಹಸ್ರನಾಮಸ್ತೋತ್ರಮ್||
+ಅಸ್ಯಶ್ರೀವೇದವ್ಯಾಸಸಹಸ್ರನಾಮಸ್ತೋತ್ರಮಂತ್ರಸ್ಯ
+ಬ್ರಹ್ಮಾಋಷಿಃ,ಅನುಷ್ಟುಪ್ಛಂದಃ
+ಭಗವಾನ್ಶ್ರೀವೇದವ್ಯಾಸೋದೇವತಾ
+ಶ್ರೀಪರಮಾತ್ಮಪ್ರೀತ್ಯರ್ಥಂಪಾಠೇವಿನಿಯೋಗಃ||
+||ಅಥಧ್ಯಾನಂ||
+ವಂದೇದೇವಂನಿಗಮನಿಕರೈಃ
+ಸ್ತೂಯಮಾನಂಮುನೀಂದ್ರಮ್|
+ಶ್ರೇಷ್ಠಂಪ್ರೇಷ್ಟಂನಿಖಿಲವಿಬುಧೈಃ
+ಪೂಜನೀಯಂಮನೋಜ್ಞಮ್||
+ನಿತ್ಯಂಸತ್ಯಂನಿಜಜನಮನೋ-
+ಭೀಷ್ಟದಂಭೀತಿನಾಶಮ್|
+ವೇದವ್ಯಾಸಂಶುಭಗುಣನಿಧಿಂ
+ಜ್ಞಾನದಂಜ್ಞಾನಿಗಮ್ಯಮ್||
+ನಾರಾಯಣಂನಿರಾಕಾರಂ
+ಶುಭಾಕಾರಂಚಿದಾಕೃತಿಮ್|
+ನಿರ್ವಿಕಲ್ಪಂನಿರಾಧಾರಂ
+ನಿರ್ವಿಕಾರಂವಿಕಾರಕಮ್||೧||
+ವೇದವ್ಯಾಸಂಮುನಿಶ್ರೇಷ್ಠಂ
+ಶುಕತಾತಂಸುರಾಧಿಪಮ್|
+ವೇದಗಮ್ಯಂವಿಧಾತಾರಂ
+ವಿದ್ವಾಂಸಂವೇದವೇದಕಮ್||೨||
+ಆನಂದಂಅಮರಾರಿಘ್ನಂ
+ದುರಾರಾಧ್ಯಂಜನಾರ್ದನಮ್|
+ಆರಾಧಿತಂಸುರಾರಾಧ್ಯಂ
+ನಿರಂಜನಮನಾಮಯಮ್||೩||
+ವೇದ್ಯಂವೇದವಿದಂದೇವಂ
+ವಂದ್ಯಂವೇದಾಂತವೇದಿತಮ್|
+ವಾಸವೀತನಯಂವ್ಯಾಸಂ
+ವಾಸವಾನುಜಮೀಶ್ವರಮ್||೪||
+ಪೀತಾಂಬರಂಕಂಜನಾಭಂ
+ಅಜಾತಾತಂಶುಕಸ್ತುತಮ್|
+ವಾಸುದೇವಂವಾಮದೇವಂ
+ವಾಗೀಶ್ವರಮಕಂಪಿನಮ್||೫||
+ವೇದಾತೀತಂವಾಗತೀತಂ
+ವೇದವಾಕ್ಪ್ರತಿಪಾದಿತಮ್|
+ವೇದೋದ್ಧರಂಮೀನರೂಪಂ
+ಅನಿರೂಪ್ಯಂಸದಾಶಿವಮ್||೬||
+ವೇದಾಧಾರಂಸದಾಧಾರಂ
+ಧರಾಪತಿಮತೀಂದ್ರಿಯಮ್|
+ವಿಧಿಂವಿಶ್ವಸೃಜಂವಿಶ್ವಂ
+ಧಾತಾರಂಪುರುಷೋತ್ತಮಮ್||೭||
+ಜಗದಾದಿಂಜಗನ್ನಾಥಂ
+ಜಗದ್ವಂದ್ಯಂಜಗತ್ಪತಿಮ್|
+ಜಗತ್ಪಾಲಂನೃಪಂಚಾಸ್ಯಂ
+ಜಗತ್ಕಾರಣಕಾರಣಮ್||೮||
+ಪದ್ಮನಾಭಂಸಹಸ್ರಾಕ್ಷಂ
+ಶತಾನಂದಂಸನಾತನಮ್|
+ಅಭಿರಾಮಂಪರಾತ್ಮಾನಂ
+ವೇದರಾಜಂಯದೂದ್ವಹಮ್||೯||
+ಹೃಷೀಕೇಶಂದಯಾಸಿಂಧುಂ
+ರಾಮಚಂದ್ರಂರಮಾಧವಮ್|
+ಪರಾತ್ಪರಂರಾಘವೇಂದ್ರಂ
+ಯಾದವೇಂದ್ರಂಶುಭಾವಹಮ್||೧೦||
+ವಿಘ್ನೇಶ್ವರಂತಪೋಮೂರ್ತಿಂ
+ಮಾಧವಂಮಧುಸೂದನಮ್|
+ಕೇಶವಂಕೇಶಿಸಂಹಾರಂ
+ರುಕ್ಮವರ್ಣಂಮಹಾಮತಿಮ್||೧೧||
+ಉತ್ಪಾದಕಂಪುರಾಣಜ್ಞಂ
+ವಾಮನಂಕಾಮಿನೀಪ್ರಿಯಮ್|
+ಗೋವಿಂದಂಗೋಕುಲಾನಂದಂ
+ರಾಜರಾಜಮನಿಂದಿತಮ್||೧೨||
+ಚತುರ್ಭುಜಂಚತುರ್ವ್ಯೂಹಂ
+ಶ್ರೀಧರಂಶ್ರೀವಿಭಾವನಮ್|
+ಪ್ರದ್ಯುಮ್ನಂಬದರೀವಾಸಂ
+ಅನಿರುದ್ಧಂಕೃಪಾನಿಧಿಮ್||೧೩||
+ಸತ್ಯಸ್ವರೂಪಮವ್ಯಕ್ತಂ
+ಚತುರ್ಮುಖನುತಿಪ್ರಿಯಮ್|
+ಸ್ಮಿತಾನನಂಚಂದ್ರಮುಖಂ
+ಸತ್ಯಸಂಕಲ್ಪಮಚ್ಯುತಮ್||೧೪||
+ವಿಶ್ವಾದಿಮಧ್ಯನಿಧನಂ
+ಸತ್ಯಭಾಮೇಶಮುನ್ನತಮ್|
+ಸತ್ಯಪ್ರತಿಷ್ಠಮುತ್ಸಾಹಂ
+ಅನಾದಿನಿಧನಂಪರಮ್||೧೫||
+ಅಂತರ್ಯಾಮಿಣಮಾತ್ಮಾನಂ
+ಅಂತರಾತ್ಮಾನಮುತ್ತಮಮ್|
+ಪರಮಾತ್ಮಾನಮಾನಂದಂ
+ಪ್ರೇಯಸಂಜೀವಜೀವನಮ್||೧೬||
+ಕೃಷ್ಣಾಪ್ರಿಯಂಜಿಷ್ಣುಸಖಂ
+ಪರಮಂಪರಮೇಷ್ಠಿನಮ್|
+ಪರಮಾನಂದಮುದ್ಯುಕ್ತಂ
+ವೃಷ್ಣಿವಂಶಪ್ರದೀಪಕಮ್||೧೭||
+ಭಕ್ತಿಗಮ್ಯಂಮಾರಮಣಂ
+ಭರ್ತಾರಂಭಕ್ತಮುಕ್ತಿದಮ್|
+ಅಜ್ಞಾನದೂರಂಜ್ಞಾತಾರಂ
+ಅನಂತಶಿರಸಂಗುರುಮ್||೧೮||
+ಅಗಸ್ತ್ಯಪ್ರಿಯಮಾರಾಧ್ಯಂ
+ಆದಿಂಪರಮಮಂಗಲಮ್|
+ಅಣುಮನಂತನಾಮಾನಂ
+ಅಜ್ಞಾನಹರಮಾಗಮಮ್||೧೯||
+ಜ್ಞಾನಾತ್ಮಾನಂಮಹಾಮಾಯಂ
+ಮಹಾಂತಂಪರಮೇಶ್ವರಮ್|
+ನಿರ್ಗುಣಂಸದ್ಗುಣಾಕಾರಂ
+ಮಾಯಾತೀತಂಜಗತ್ಪ್ರಭುಂ||೨೦||
+ಪರಮೇಶಂಪ್ರಿಯಂಪೂರ್ಣ೦
+ಬ್ರಾಹ್ಮಣಂಬ್ರಾಹ್ಮಣಪ್ರಿಯಮ್|
+ಅನಂತಂಗುಣಭೂಮಾನಂ
+ಸನಕಾದಿಪ್ರಪೂಜಿತಮ್||೨೧||
+ದಾಮೋದರಂದಮೋಪೇತಂ
+ರಮೇಶಂವೆಂಕಟೇಶ್ವರಮ್|
+ಕಲ್ಯಾಣಗುಣಮೀಶಾನಂ
+ಕಾಲಕಾಲಂಶಿವಸ್ತುತಮ್||೨೨||
+ಬ್ರಹ್ಮಣ್ಯದೇವಂಬ್ರಹ್ಮಾಣಂ
+ಕ್ಷತ್ರಿಯಂಕ್ಷತ್ರಿಯಾಂತಕಮ್|
+ಭಾರ್ಗವಂಬ್ರಾಹ್ಮಣಶ್ರೇಷ್ಠಂ
+ವಿಶ್ವೇಶಂವಿಶ್ವವಂದಿತಮ್||೨೩||
+ವಿಶ್ವರೂಪಂವಿಶ್ವನಾಥಂ
+ಸತ್ಸ್ವರೂಪಂಗುಣಾಕರಮ್|
+ಸದಾನಂದಂಚಿದಾನಂದಂ
+ವೆಂಕಟೇಶಂಸುರೇಶ್ವರಮ್||೨೪||
+ಸಂಕರ್ಷಣಂನಿಮ್ನನಾಭಿಂ
+ಜಾಮದಗ್ನಿಂಮುರಾಂತಕಮ್|
+ಭೂವರಾಹಂಭೂಪತೀಂದ್ರಂ
+ಭೂಪವೃಂದವಿರಾಜಿತಮ್||೨೫||
+ಭಕ್ತಪಾಲಂಸುರಾರಿಘ್ನಂ
+ನೃಸಿಂಹಂಮನೋಹರಮ್|
+ದೋಷದೂರಂದೋಷನಾಶಂ
+ಭೀತಿನಾಶಾಭಯಪ್ರದಮ್||೨೬||
+ಮನೋರಮಂಮಾನನೀಯಂ
+ಮಾರತಾತಂಮದಾಪಹಮ್|
+ಇಂದಿರೇಶಂಸುಂದರಾಂಗಂ
+ಕುಂದದಂತಂಸುಖಪ್ರದಮ್||೨೭||
+ಅರಿಂದಮಂಮಹಾದೇವಂ
+ಮಂಜುವಾಣಿಂಮನೋಮಯಮ್|
+ವಿಶ್ವಂಭರಂಶಂಭುನಾಥಂ
+ಭಗವಂತಂನಿಯಾಮಕಮ್||೨೮||
+ವಿದ್ಯಾಪ್ರದಂಪ್ರಾಣಮಯಂ
+ಓಜಸ್ವಿನಮಧೋಕ್ಷಜಮ್|
+ಧನ್ವಂತರಿಂಚಾರುನೇತ್ರಂ
+ಆಯುರ್ವೇದವಿದಂಹರಿಮ್||೨೯||
+ಜಿತಕ್ರೋಧಂತ್ರಿಲೋಕೇಶಂ
+ವಿಲಾಸಿನಮನುತ್ತಮಮ್|
+ವಸುಪ್ರದಂಧರ್ಮರಾಜಂ
+ಸ್ತವಪ್ರಿಯಮಯೋನಿಜಮ್||೩೦||
+ಮನೋಜವಂತೀರ್ಥಕರಂ
+ಜಿತಾಮಿತ್ರಂಕೃತಾಗಮಮ್|
+ಸುದರ್ಶನಂಮಂಗಲದಂ
+ಪವಮಾನಂಬಲಿಪ್ರಿಯಮ್||೩೧||
+ತ್ರಿವಿಕ್ರಮಂತ್ರಿಕಾಲಜ್ಞಂ
+ಚತುರ್ವೇದವಿಭಾಜಕಮ್|
+ದೈಪಾಯನಂಧರ್ಮನಿಷ್ಠಂ
+ರಾಮಭದ್ರಂಮುನೀಶ್ವರಮ್||೩೨||
+ಶಿವಾನಂದಂಚಿದಾನಂದಂ
+ಪೂರ್ಣಾನಂದಂಜಿತಾಖಿಲಮ್|
+ಮಹಾಮಖಂಮಹಾಭೋಗಂ
+ಮಹಾಶಕ್ತಿಂಮಹಾದ್ಯುತಿಮ್||೩೩||
+ಶ್ರೀನಿವಾಸಂಬ್ರಹ್ಮವಿದಂ
+ಉದ್ಧಾರಕಮಘಾಪಹಮ್|
+ಧನುರ್ಧರಂಧನುರ್ವೇದವಿದಂ-
+ಕಾಮಿತಕಾಮದಮ್||೩೪||
+ಕಮನೀಯಂಕಾಮತಾತಂ
+ಸೋಮವಂಶವಿಭೂಷಣಮ್ |
+ರಾವಣಾರಿಂಜಾನಕೀಶಂ
+ರಾಮಂಲೋಕಮನೋಹರಮ್||೩೫||
+ಸುಬ್ರಹ್ಮಣ್ಯಂಕೋಮಲಾಂಗಂ
+ಪರಮಾರ್ಥಂಪರಾಯಣಮ್|
+ಗದಾಧರಂಶಂಖಪಾಣಿಂ
+ಚಕ್ರಪಾಣಿಂನರೋತ್ತಮಮ್||೩೬||
+ಅಂತರಂಗಂರಂಗನಾಥಂ
+ಪಾಂಡುರಂಗಂರಘೂತ್ತಮಮ್|
+ಸೀತಾಪತಿಂರುಕ್ಮಿಣೀಶಂ
+ನಿತ್ಯಾನಂದಂಜಗದ್ಗುರುಮ್||೩೭||
+ಕಾಲಾತೀತಂಕಂಜಧರಂ
+ಕಲ್ಯಾಣದಮನಿರ್ಜಿತಮ್|
+ಜಿತಾರಾತಿಂಜಯಂತಾರಿಂ
+ಕುಂಭಕರ್ಣವಿದಾರಣಮ್||೩೮||
+ಭೂತಾತ್ಮಾನಂವಿಜಿಜ್ಞಾಸ್ಯಂ
+ಮಹಾವಿಷ್ಣುಂಮಲಾಪಹಮ್|
+ಮಾಲಾಧರಂಕಷ್ಟಹರಂ
+ಏಕಾತ್ಮಾನಂಕಲಾನಿಧಿಮ್||೩೯||
+ಆನಂದಿನಂಸಹಸ್ರೋಲ್ಕಂ
+ಸಹಸ್ರಾದಿತ್ಯಸನ್ನಿಭಮ್|
+ಔಷಧೀಶಂದೇವದೇವಂ
+ವಟುರೂಪಂವರಪ್ರದಮ್||೪೦||
+ಸಂಹರ್ತಾರಂಪ್ರಕರ್ತಾರಂ
+ವಿಕರ್ತಾರಂಶ್ರುತೀಶ್ವರಮ್|
+ಐತರೇಯಂಮಾರುತೀಶಂ
+ಗೋಕುಲೇಶಂನಿರಂತರಮ್||೪೧||
+ನಿರಂಕುಶಂನಿರಾತಂಕಂ
+ನಿರ್ನಿಮೇಶಂಸ್ಮೃತೀಶ್ವರಮ್|
+ಸಂಸ್ಕರ್ತಾರಂಅನಿರ್ವಿಣ್ಣಂ
+ಅವಿಚ್ಛಿನ್ನ೦ಇಲಾಪತಿಮ್||೪೨||
+ಪ್ರಾಣನಾಥಂಪ್ರೇಷ್ಟತಮಂ
+ಅಪ್ರಮೇಯಂಭವೋದ್ಭವಮ್|
+ಗಂಗೋದ್ಭವಂಗಯಾಕ್ಷೇತ್ರ-
+ವಾಸಿನಂಶ್ರೀನಿಕೇತನ||೪೩||
+ಶಾಸ್ತ್ರಯೋನಿಂಪೋಷಿತಾರಂ
+ಶಾಸಿತಾರಂತಮೋಹರಮ್|
+ಜ್ಞಾನಪ್ರದಂನಿಯಂತಾರಂ
+ಭವಬಂಧವಿಮೋಚಕಮ್||೪೪||
+ವರಾಹಂವೇಣುಗೋಪಾಲಂ
+ಅರುಣಂಪೂರ್ವಷಡ್ಗುಣಮ್|
+ಅಗದಂಕಾರಂಅಕ್ರೂರಂ
+ಉದಾರಂವೇದಭಾಸಕಮ್||೪೫||
+ಸತ್ಯವ್ರತಂಪ್ರಲಂಬಘ್ನಂ
+ಮಕಾರಂಭವಮೋಚಕಮ್|
+ಉದ್ಯಮಪ್ರಿಯಮಕ್ಷೋಭ್ಯಂ
+ಶಿಂಶುಮಾರಂಮೃಡಾರ್ಚಿತಮ್||೪೬||
+ತೈಜಸಂತ್ರಿಗುಣಾತೀತಂ
+ಛಂದೋಗಮ್ಯಂಗತಿಪ್ರದಮ್|
+ಮಹೀವಾಸಂಮಹಾವೀರಂ
+ಉಪೇಂದ್ರಂನರಕಾಂತಕಮ್||೪೭||
+ವಿದ್ಯಾಧಿನಾಥಂನಿಷ್ಕಾಮಂ
+ಅಕಾರಂಕಪಿಪಾಲಕಮ್|
+ಕಪಿಲಂನತಮಂದಾರಂ
+ಅಜಿತಂಭವಪೂಜಿತಮ್||೪೮||
+ಅನಂತಗುಣಮಾದಿತ್ಯಂ
+ದೇವಂಪರಶುಧಾರಿಣಮ್|
+ಬ್ರಹ್ಮರ್ಷಿಪೂಜಿತಂಕೃಷ್ಣಂ
+ಜಾನಕೀಜೀವನಂರಘುಮ್||೪೯||
+ಜಾಹ್ನವೀಜನಕಂಶಾಂತಂ
+ಕೂರ್ಮಂಪತಿತಪಾವನಮ್|
+ಪ್ರಮಾಣಪ್ರಮಿತಂದಾಂತಂ
+ಪ್ರಣತಾರ್ತಿಹರಂಶಮಮ್||೫೦||
+ಇಷ್ಟದಾಯಕಮೇಷ್ಟವ್ಯಂ
+ಪ್ರಸನ್ನವದನಂವರಮ್|
+ಅನಾಥಪಾಲನಂಧೀರಂ
+ಕಷ್ಟಹಾರಕಮೀಪ್ಸಿತಮ್||೫೧||
+ಅನೇಕಮೂರ್ತಿಮಾಧಾರಂ
+ಪ್ರಾಜ್ಞಂವರುಣಪೂಜಿತಮ್|
+ದಿಕ್ಪಾಲೋಪಾಸಿತಂಗಮ್ಯಂ
+ಉಪಕಾರಕಮಾಶ್ರಿತಮ್||೫೨||
+ವರೇಣ್ಯಂಕಮಲಾನಾಥಂ
+ಪ್ರಜ್ಞಾನಂಭಕ್ತವತ್ಸಲಮ್|
+ನಾಗಶಾಯಿನಮೀಶೇಷಂ
+ಶಾಂತಿದಂಪ್ರಾಜ್ಞಮಾನಿತಮ್||೫೩||
+ಲಕ್ಷ್ಮೀಪತಿಂದೀನಬಂಧುಂ
+ವಾಗೀಶಂವಾಗ್ವಿಶಾರದಮ್|
+ಭಗಘ್ನಂಪುಂಡರೀಕಾಕ್ಷಂ
+ಶಾಶ್ವತಂಶುಭಲಕ್ಷಣಮ್||೫೪||
+ದೇವೇಂದ್ರವಂದಿತಂವಿಷ್ಣುಂ
+ಚಂದ್ರರಾಹುಶಿರೋಹರಮ್|
+ಚಂಡಪ್ರತಾಪಂದೃಷ್ಟಾರಂ
+ಗೋವರ್ಧನಧರಂದಮಮ್||೫೫||
+ಪರಾಜಿತಾಖಿಲಂತುರ್ಯಂ
+ಅನಿಷ್ಟಮಪರಾಜಿತಮ್|
+ಪರಬ್ರಹ್ಮಾಣಮುತ್ಕರ್ಷ೦
+ಅಪಾರಂಶಾರ್ಙ್ಗಧಾರಿಣಮ್||೫೬||
+ಲೋಕಾಭಿರಾಮಂಶ್ರೀರಾಮಂ
+ರಮಾರಮಣಂಅಕ್ಷರಮ್|
+ದೇವಾಧಿದೇವಮೋ೦ಕಾರಂ
+ಕಲ್ಪನಾತೀತಮವ್ಯಯಮ್||೫೭||
+ಪ್ರಮೇಯತಮಂಅಚ್ಛೇದ್ಯಂ
+ಆನಂದಮಯಮಾತತಮ್|
+ವಿಜ್ಞಾನಮಯಮಾಕಾಶಂ
+ಅಧಿಷ್ಠಾತಾರಮದ್ಭುತಮ್||೫೮||
+ಸುಂದರಂಜಾನಕೀಜಾನಿಂ
+ರಾಘವಂರಘುನಂದನಮ್|
+ರಾಕ್ಷಸಾನ್ವಯಸಂಹಾರಂ
+ತಾಟಕಾಘಾತಿನಂಯಮಂ||೫೯||
+ಪ್ರಸನ್ನೇಂದುಮುಖಂಕಾಂತಂ
+ಗೋಪಾಲ೦ಗೋಪಬಾಲಕಮ್|
+ಪುರಾಣಪುರುಷಂಕಾಲಂ
+ಗೋಪಬಾಲಕಪಾಲಕಮ್||೬೦||
+ವಸುಂಧರಾವರಂಕಾಮಂ
+ಊರ್ಜಮಂಡಜವಾಹನಮ್|
+ಉಚ್ಚಮಕ್ಷಯತೂಣೀರಂ
+ಊರ್ಧ್ವಮೀತಿವಿನಾಶನಮ್||೬೧||
+ಚಕ್ರದಾರಿತನಕ್ರಾಸ್ಯಂ
+ಮಂದರಾದ್ರಿವಿಧಾರಕಮ್|
+ಶಾಶ್ವತಾನಂದದಾತಾರಂ
+ಶಶ್ವದೇಕಸ್ವರೂಪಿಣಮ್||೬೨||
+ಶ್ವೇತದ್ವೀಪಕೃತಾವಾಸಂ
+ಚರಾಚರನಿಯಾಮಕಮ್|
+ಸತ್ಯವೃತೇಷ್ಟದಂಮತ್ಸ್ಯಂ
+ದೇವೇಂದ್ರಮದಹಾರಿಣಮ್||೬೩||
+ಉಪಾಸಕೇಷ್ಟದಾತಾರಂ
+ಚಾರುಚಾಮರವೀಜಿತಮ್|
+ಕಾಳೀಯೋರಗದರ್ಪಘ್ನಂ
+ಬಲರಾಮಾನುಜಂಬಲಂ||೬೪||
+ಕಿರೀಟಾಂಗದಕೇಯೂರ-
+ಹಾರಭೂಷಣಭೂಷಿತಮ್|
+ಚರಾಚರಮನೋಹಾರಿ
+ಮುರಳೀಮಧುರಸ್ವರಮ್||೬೫||
+ಚಕ್ರಿಣಂಸಜ್ಜನಸಖಂ
+ವಂದಿತಂಹನುಮತ್ಪ್ರಭುಮ್|
+ಭಾಜಕಂಸಿದ್ಧಿದಂಸಿದ್ಧಂ
+ಶಾಸಕಂಶಂಕರಂಶುಭಮ್||೬೬||
+ಔತ್ತಾನಪಾದಿವರದಂ
+ಕಲಿಕಲ್ಮಷನಾಶನಮ್|
+ಕಾಕಾಸುರಾಕ್ಷಿಹರ್ತಾರಂ
+ಖರದೂಷಣಮಾರಣಮ್||೬೭||
+ಶ್ರೀಕರಂಶ್ರೀನಿಧಿಂಶ್ರೀಶಂ
+ಶ್ರೇಯಸಂಪುಣ್ಯಕೀರ್ತನಮ್|
+ಅಮೃತಂಅಮರಾರಿಘ್ನಂ
+ಅಭಯಂಶೋಧಕಂಪ್ರಭುಮ್||೬೮||
+ವಂದಾರುಜನಮಂದಾರಂ
+ವೃಂದಾವನವಿಹಾರಿಣಮ್|
+ವೃಂದಾರಕಗಣಾಧ್ಯಕ್ಷಂ
+ವನಮಾಲಾವಿಭೂಷಿತಮ್||೬೯||
+ಕರ್ತಾರಂಅನಲಂಪಾಲಂ
+ಅಶ್ವತ್ಥಂಶೋಕನಾಶನಮ್|
+ಪ್ರಕಾಶಮನಘಂಭದ್ರಂ
+ಸಮಮೌರಸಮುಜ್ವಲಮ್||೭೦||
+ಮುರಳೀಗಾನಮಾಧುರ್ಯ-
+ಕರ್ಷಿತಾಖಿಲಗೋಕುಲಮ್|
+ಆಕೃಷ್ಟಗೋಪಿಕಾಗೋಪಚಿತ್ತಂ
+ಮೋಹಕಮೋಹನಮ್||೭೧||
+ಆಮರಂದುರ್ಗಮಂಶೂರಂ
+ಅಮೋಘಂಮೇಘಸುಸ್ವರಮ್|
+ಅಚಿಂತ್ಯಂಕಲ್ಕಿನಂಘೋರಂ
+ಅಂತಕಂದುರಿತಾಂತಕಮ್||೭೨||
+ಸ್ಮಿತಮೋಹಿತಬ್ರಹ್ಮಾದಿದೇವಂ
+ಭಾಗವತಪ್ರಿಯಮ್|
+ಶಂಖಚಕ್ರಗದಾಪದ್ಮಧಾರಿಣಂ
+ಗರುಡಧ್ವಜಮ್||೭೩||
+ಅಂಶಿನಂದಿವ್ಯಕಮಠಂ
+ಕಾರಣಂಕರುಣಾಕರಮ್|
+ಅನಿಲಂನಾರದನುತಂ
+ಕಾಮಿನಂಜಿತಮನ್ಮಥಂ||೭೪||
+ಇಚ್ಚಾಮಾತ್ರವಿಸೃಷ್ಟಾರಂ
+ವಿಶ್ವಾಮಿತ್ರಮಖಾವನಮ್|
+ಕಮಲಾಪಾಂಗಸಂತುಷ್ಟ೦
+ಕಮಲಾಯತಲೋಚನಮ್||೭೫||
+ನಂದಗೋಪಸುತಂನಂದಂ
+ಲೀಲಾಕೇಳೀವಿನೋದಿನಮ್|
+ವಿಧೀಶಮುಖಗೀರ್ವಾಣಯಾ-
+ಜ್ಞಾವಿರ್ಭೂತಮಕ್ಷಯಮ್||೭೬||
+ವಿದ್ಯಾಧರವಿಮೋಕ್ತಾರಂ
+ವೇಣುಗಾನವಿಶಾರದಮ್|
+ಸ್ವಪ್ರಕಾಶಂವೀತಭಯಂ
+ಉಪಾಸ್ಯಂಮಂಗಲಾಯುಧಮ್||೭೭||
+ಕರೀಂದ್ರವರದಂಶುದ್ಧಂ
+ದೃಶ್ಯಂಪದ್ಮಾಪತೀಪ್ರಿಯಮ್|
+ಅಹಲ್ಯೋದ್ಧಾರಕಂಭಾವಂ
+ಶಿವಂನಾಗಾರಿವಾಹನಮ್||೭೮||
+ಸುಬಾಹುಮಾರಕಂಭೀಮಂ
+ಭವಾಂಬೋಧಿಘಟೋದ್ಭವಮ್|
+ಅಕ್ರೂರವರದಂಭವ್ಯಂ
+ಭೀಮೋಪಾಸಿತವಿಗ್ರಹಮ್||೭೯||
+ಅಂಬರಾಂತಧೃತಿಂಸಾಂಬತಾತಂ
+ಜಾಂಬವತೀಪ್ರಿಯಮ್|
+ಅಯೋಧ್ಯಾಪಾಲಕಂವೀರಂ
+ಅಘಾಸುರವಿನಾಶಕಮ್||೮೦||
+ಕರುಣಾಭರಣಂಭೂತಿಂ
+ಕಬಂಧೋದ್ಧಾರಕಂಧೃತಿಮ್|
+ಕಪಾಲಿಪೂಜಿತಂಪೂಜ್ಯಂ
+ಜಟಾವಲ್ಕಲಧಾರಿಣಮ್||೮೧||
+ಸೀತಾಚಕೋರಿಶಶಿನಂ
+ರುಕ್ಮಿಣೀಚಾತಕಾಂಬುದಮ್|
+ಸತ್ಯಾಮಯೂರೀಸ್ತನಿತಂ
+ಕಾಳಿಂದೀಕೋಕಿಲಾಮಧುಮ್||೮೨||
+ಬ್ರಹ್ಮಸೂತ್ರಪ್ರಣೀತಾರಂ
+ತ್ರಾತಾರಂತ್ರಿಜಗತ್ಪತಿಮ್|
+ಪುರಾಣಂಪುರುಷಂಪಾರಂ
+ಸತ್ಯಂಸತ್ಯಪರಾಕ್ರಮಮ್||೮೩||
+ಬ್ರಹ್ಮರ್ಷಿಸೇವಿತಂಬ್ರಹ್ಮ
+ಬ್ರಹ್ಮೇಶಾನಾದಿಸಂಸ್ತುತಮ್|
+ದೇವರ್ಷಿನಾರದಪ್ರೇಷ್ಟಂ
+ಪುರಾಣಪ್ರತಿಪಾದಿತಮ್||೮೪||
+ಪಾರಗಂಜ್ಞಾನದಂಜ್ಞೇಯಂ
+ಮುಕುಂದಂಮೋಕ್ಷದಾಯಕಮ್|
+ಸೇವ್ಯಂಹಾಸಯುತಾಸ್ಯಾಬ್ಜಂ
+ಅಜ್ಞಾನದಂಅಧೀಶ್ವರಮ್||೮೫||
+ಹಂಸಂಸರ್ವವಿಜಿಜ್ಞಾಸ್ಯಂ
+ಲೀಲಾಮಾನುಷವಿಗ್ರಹಮ್|
+ಪಾರಾಶರಂಪರಾರಾಧ್ಯಂ
+ಶಿಷ್ಟಂವಿಜ್ಞಾನರೋಚಿಷಂ||೮೬||
+ಯೋಗೀಂದ್ರಂ,ತ್ಯಾಗಿನಂಯಜ್ಞಂ
+ಯಜ್ಞಾಪೂರ್ವಪ್ರದಾಯಕಮ್|
+ಯಜ್ಞೇಶಂಯಜ್ಞಭೋಕ್ತಾರಂ
+ನಿತ್ಯತೃಪ್ತಂರಘೂದ್ವಹಮ್||೮೭||
+ಯವನಾಧಿಪಹಂತಾರಂ
+ಇಂದ್ರಂಇಂದ್ರಾದಿವಂದಿತಮ್|
+ಕ್ಷಯಾಪಸ್ಮಾರರೋಗಾದಿ
+ನಾಶಕಂಕ್ಷೇಮದಾಯಕಮ್||೮೮||
+ಪೃಥುಂಪೃಥುಗುಣಂಗೂಢಂ
+ಪೂರ್ವದೇವಭಯಾನಕಮ್|
+ಯೋಗಿನಂಯೋಗದಂಯೋಗ್ಯಂ
+ಶಾರದೇಂದುಮುಖಶ್ರಿಯಮ್||೮೯||
+ಪೂರ್ಣ೦ಮಾಯಾವಿನಂಮಾರಂ
+ಹಿರಣ್ಯಾಕ್ಷನಿಷೂದನಮ್|
+ಸನತ್ಕುಮಾರಂಗತಿದಂ
+ಮುಚುಕುಂದೇಷ್ಟದಾಯಕಮ್||೯೦||
+ನಿಶಾಚರೇಶಸಂಹಾರಂ
+ನಿಶಾಕರಮುಖಾಂಬುಜಮ್|
+ದಿನೇಶಂಮಧ್ವಹೃತ್ಕಂಜ
+ದಿನೇಶಂರವಿವಿಕ್ರಮಮ್||೯೧||
+ಅನ್ನಮನ್ನಾದಮಕ್ಷುಣ್ಣಂ
+ಭಕ್ತಕಾರ್ಯೋದ್ಯಮಪ್ರಿಯಮ್|
+ಪ್ರಪನ್ನಪಾಲನರತಂರವೀಂದು-
+ನಯನಂಜಯಮ್||೯೨||
+ಕಾಮಾರಿಪೂಜಿತಂಕೂಟಂ
+ಕಾಕಪಕ್ಷಧರಂಹರಮ್|
+ಕಾರುಣ್ಯವಿಗ್ರಹಂಕೋಲಂ
+ಕಾಮಿನೀಕಾಮದಂಗತಿಮ್||೯೩||
+ಕಾಳಿಂದೀನಾಥಮಜರಂ
+ಕುಮಾರಂಕುಂತಲಾಲಕಮ್|
+ಕುಶಲ೦ಕಿನ್ನರನುತಂ
+ಕೂಟಸ್ಥಂಕುಸುಮಪ್ರಿಯಮ್||೯೪||
+ಕೇವಲಂಕೌಸ್ತುಭಧರಂ
+ಕೋವಿದಂಕೋಮಲಾಧರಮ್|
+ಕೌರವೇಶ್ವರದರ್ಪಘ್ನಂ
+ಕೃಷ್ಣಾಸಂಕಷ್ಟನಾಶನಮ್||೯೫||
+ಕೈವಲ್ಯದಾಯಕಂಗುಹ್ಯಂ
+ಕೌಸಲ್ಯೋತ್ಸಂಗಖೇಲನಮ್|
+ಗೀರ್ವಾಣವಂದಿತಂಗೀತಂ
+ಗಹನಂಗುಹಸೇವಿತಮ್||೯೬||
+ಕೋದಂಡರಾಮಂಗಂಭೀರಂ
+ಗೇಯಂಗಂಗಾಜಲಪ್ರಿಯಮ್|
+ಕೀಟಮೋಕ್ಷಪ್ರದಂಖರ್ವ೦
+ಖರಘ್ನಂಖರನಿಗ್ರಹಮ್||೯೭||
+ಗರ್ಗಪ್ರಿಯಂಗೀತರತಂ
+ಗಂಡಕೀತೀರವಾಸಿನಮ್|
+ಗಂಡಕೀಗರ್ಭಸಂಭೂತಂ
+ಗಂಧಮಾದನಸೇವಿತಮ್||೯೮||
+ಗುಹಾಪ್ರವಿಷ್ಟಂಚತುರಂ
+ಗೋಹಿತಂಗತಿದಾಯಕಮ್|
+ಗಾತ್ರಂಗಂಗಾಧರಾರಾಧ್ಯಂ
+ಗುರುಸೇವಾಪರಾಯಣಮ್||೯೯||
+ಗೋಪಬಾಲಪ್ರಿಯಂಗೋಪೀ-
+ಸಂಗತಂನಂದನಂದನಮ್|
+ಗೋಪೀಪ್ರಿಯಂಘನಾನಂದಂ
+ಗೋಪೀವಸ್ತ್ರಾಪಹಾರಿಣಮ್||೧೦೦||
+ಗೋವರ್ಧನಂಘನಪ್ರಜ್ಞಂ
+ಗೋಷ್ಪದೀಕೃತವಾರಿಧಿಮ್|
+ಗೋಪಬಾಲಾರ್ಥಿತಾಶೇಷ-
+ದಾಯಕಂಗೌತಮಪ್ರಿಯಮ್||೧೦೧||
+ಗೌರೀರಮಣಹೃತ್ಕಂಜ
+ಸೂರ್ಯಂಗೋಕುಲಪಾಲಕಮ್|
+ಚತುರೂಪಂಚಂಚಲಾಕ್ಷಂ
+ಚಿನ್ಮಯಂಚಾಲಕಂಚಲಮ್||೧೦೨||
+ಚಯಂಚತುರ್ಗತಿಂಚಿತ್ತ-
+ಹಾರಕಸ್ಮಿತಸುಂದರಮ್|
+ಚರಾಚರನಿಯಂತಾರಂ
+ಚರಾಚರಮನೋಹರಮ್||೧೦೩||
+ಛಂದೋಮಯಂಚಂಡಬಾಣಂ
+ಛಂದೋಗಮ್ಯಂಜಯಪ್ರದಮ್|
+ಚೇತನಂಚಿತ್ರಚರಿತಂ
+ಛಾಂದೋಗ್ಯಪ್ರತಿಪಾದಿತಮ್||೧೦೪||
+ಜಟಾಯುಮೋಕ್ಷದಂಜುಷ್ಟಂ
+ಜ್ಯೇಷ್ಠಂಚಾಣೂರಮರ್ದನಮ್|
+ಜಟಾಯುಸ್ತುತಿಸಂತುಷ್ಟ೦
+ಸ್ವಚ್ಛಂದಂಜಾಡ್ಯಹಾರಿಣಮ್||೧೦೫||
+ಜನ್ಮಮೃತ್ಯುಹರಂಜನ್ಮ-
+ಮೃತ್ಯುದೂರಂಜಿತಾಮಯಮ್|
+ಜಪಾಕುಸುಮಸಂಕಾಶಂ
+ಜಾಂಬೂನದನಿಭಾಂಬರಮ್||೧೦೬||
+ಜಲಕ್ರೀಡಾಸಮಾಸಕ್ತಂ
+ಜೀವಜಾಲನಿಯಾಮಕಮ್|
+ಜಾಂಬವತ್ಸೇವಿತಂಜಾನಕೀ-
+ಪ್ರಿಯಂತಾಪತ್ರಯಾಪಹಮ್||೧೦೭||
+ತಾಪಸಾರಾಧಿತಂತುಷ್ಟ೦
+ತಾರಾಪತಿನಿಷೂದನಂ|
+ತಾರಕಂತಾಲಭೇತ್ತಾರಮ್
+ದಂಡಕಾರಣ್ಯವಾಸಿನಮ್||೧೦೮||
+ತತ್ತ್ವಂತತ್ತ್ವವಿದಂತಥ್ಯಂ
+ತೋಷಕಂತತ್ತ್ವವೇದಕಮ್|
+ತ್ರಿದಶಾಧಿಪಸಂತೋಷ-
+ದಾಯಕಂದನುಜಾಂತಕಂ||೧೦೯||
+ದಮನಂದಾನಭೋಕ್ತಾರಂ
+ದಾತಾರಂದೀನವತ್ಸಲಮ್|
+ದೀನಬಂಧುಂದೀನಪಾಲಂ
+ದಂತವಕ್ರವಿನಿಗ್ರಹಮ್||೧೧೦||
+ದಯಾಮಯಂದುಃಖದೂರಂ
+ದುಃಖದಂದುಃಖನಾಶನಮ್|
+ದುಃಸಹಂದುರ್ಧರಂದೂರಂ
+ದುರ್ದಮಂದೂರದರ್ಶಿನಮ್||೧೧೧||
+ದುಷ್ಟಶೋಷಂಶಿಷ್ಟಪೋಷಂ
+ದುರ್ಲಭಂದುರಿತಕ್ರಮಮ್|
+ದಿಗಂತಕೀರ್ತಿ೦ದರ್ಪಘ್ನಂ
+ದಿಕ್ಪಾಲಂದಾಸಪಾಲಕಮ್||೧೧೨||
+ದೋರ್ದಂಡನಾಶಿತಾಶೇಷ-
+ಶಿಷ್ಟವೈರೀತತಿಂತತಮ್|
+ದಾಸಯೋಗಕ್ಷೇಮವಹಂ
+ದೇವಕೀವಸುದೇವಜಮ್||೧೧೩||
+ದೇವಕೀವತ್ಸಲಂದೇವ-
+ಹೂತಿಗರ್ಭಸಮುದ್ಭವಮ್|
+ದೇವಕೀಲಾಲಿತಂದೇವ-
+ದೇವೀಸಂಘಸಮರ್ಚಿತಮ್||೧೧೪||
+ದೇಶಕಾಲಾನವಚ್ಛಿನ್ನ೦
+ದಶಾನನಶಿರೋಹರಮ್|
+ದ್ವಾರಕೇಶಂದಾಶರಥಿಂ
+ದಿಲೀಪಾನ್ವಯಸಂಭವಮ್||೧೧೫||
+ದೂರೀಕೃತಸ್ವಭಕ್ತಾರ್ತಿ೦
+ದ್ರೌಪದೀಮಾನರಕ್ಷಕಮ್|
+ದಿವ್ಯಸಿಂಹಂದ್ರುತಗೀತಂ
+ದೈತ್ಯೋದರವಿದಾರಕಮ್||೧೧೬||
+ದತ್ತಾತ್ರೇಯಂಧರ್ಮಪಾಲಂ
+ದಕ್ಷಿಣಂದಧಿವಾಮನಮ್|
+ಧರ್ಮವೇದ್ಯಂಧರ್ಮಗುರುಂ
+ಧರ್ಮ೦ಧರ್ಮಿಷ್ಠಪಾಲಕಮ್||೧೧೭||
+ಧೀಮಂತಂಧಾರಕಂದಕ್ಷಂ
+ಧೃತಧಾರ್ಯ೦ಧನಾಧಿಪಮ್|
+ನವನೀತಪ್ರಿಯಂನಮ್ಯಂ
+ನಂದನಂನಂದಿತಾಮರಮ್||೧೧೮||
+ನಂದಿತಾಖಿಲಭೂದೇವಂ
+ನತಂನಂದಕಖಡ್ಗಿನಮ್|
+ನೀಲಜೀಮೂತಸಂಕಾಶಂ
+ಧೇನುಕಾಸುರಭಂಜನಮ್||೧೧೯||
+ನಿರ್ದೋಷಂನಿರ್ಮಲಾನಂದಂ
+ನಟನಂನಿತ್ಯನೂತನಮ್|
+ನಿರ್ಮಲಾನಂದದಾತಾರಂ
+ನೂಪುರಾರವಸುಂದರಮ್||೧೨೦||
+ನುತಿತುಷ್ಟಂನಿತ್ಯಮುಕ್ತಂ
+ನಿಗಮಪ್ರತಿಪಾದಿತಮ್|
+ನಾಯಕಂನೃಗಮೋಕ್ತಾರಂ
+ನೃಸಿಂಹಂಪೀತವಾಸಸಮ್||೧೨೧||
+ನಿರ್ಲಿಪ್ತಂನೃಪತಿಂಪುಷ್ಟಂ
+ಪೋಷಕಂಪ್ರಣತಂನುತಮ್|
+ಪ್ರಪಂಚನಾಶಕಂಪ್ರಾಣಂ
+ಪಂಚಪ್ರಾಣನಿಯಾಮಕಮ್||೧೨೨||
+ಪ್ರಪಂಚಸಾರಂಪ್ರತ್ಯಕ್ಷಂ
+ಪ್ರಸ್ತುತಂಪ್ರಪಿತಾಮಹಮ್|
+ಪ್ರಣತಾಖಿಲಕ್ಲೇಶಘ್ನಂ
+ಪ್ರಾಣನಾಥಂಪ್ರಭಾಕರಮ್||೧೨೩||
+ಪ್ರಮಾಣಂಪೂರಕಂಧೀರಂ
+ಪರೋಕ್ಷಂಪಾರ್ಥಸಾರಥಿಮ್|
+ಪ್ರಭೂತಂಪ್ರಭವಂಪ್ರಾಪ್ಯಂ
+ಸರ್ವತತ್ವಾಭಿಮಾನಿನಮ್||೧೨೪||
+ಪ್ರಣವಂಪರಮೋತ್ಕರ್ಷ೦
+ಪ್ರಕರ್ಷ೦ಪ್ರಾಣಿಜೀವನಮ್|
+ಧ್ಯೇಯಂಪ್ರಪನ್ನಾರ್ತಿಹರಂ
+ಪ್ರಸಿದ್ಧಂಬಾದರಾಯಣಮ್||೧೨೫||
+ಪುಷ್ಪಾಲಂಕಾರಸಂತೃಪ್ತಂ
+ಪ್ರಸನ್ನಂಫಲದಂಫಲಮ್|
+ಪ್ರಕೃತ್ಯತೀತಂಭೂಮೀಶಂ
+ಪಾರಿಜಾತಾಪಹಾರಿಣಂ||೧೨೬||
+ಬಾಲಕೃಷ್ಣಂಬಾಲಲೀಲಾ-
+ಲೋಲಂಭರತಸೇವಿತಮ್|
+ಫಣೀಶಶಯನಂಮಾನ್ಯಂ
+ಭಾಸಕಂಭಕ್ತವತ್ಸಲಮ್||೧೨೭||
+ಭಾರತೀನಾಥರಮಣಂ
+ಭೌಮಾಸುರವಿನಾಶಿನಮ್|
+ಭೂಭಾರಹಾರಿಣಂಭೂಪ-
+ವಂದಿತಂಭೂತಭಾವನಮ್||೧೨೮||
+ಭಾಸ್ಕರಂಭೂಪತಿಂಲಕ್ಷ್ಯಂ
+ಮುರಾರಿಂಭೀಷ್ಮಮುಕ್ತಿದಮ್|
+ಯಶೋದಾಮೋದದಾತಾರಂ
+ಪ್ಲುತಂಪಾಪಾಪಹಾರಿಣಮ್||೧೨೯||
+ಮುಕ್ತಾಶ್ರಯಂರೋಗದೂರಂ
+ರಸಿಕಂರೋಗನಾಶಕಮ್|
+ಯಮಿನಂಮೋಕ್ಷದಂರಮ್ಯಂ
+ಯಮಲಾರ್ಜುನಭಂಜನಮ್||೧೩೦||
+ವರಿಷ್ಠಂಶಿವದಂವಜ್ರಂ
+ಶರ್ಮಿಷ್ಠಂಶೋಧನಂವಿಭುಮ್|
+ವಸಿಷ್ಠಂಶೋಭನಂಶೌರಿಂ
+ಸಿದ್ಧಾರ್ಥ೦ಸರಸಂಸಹಮ್||೧೩೧||
+ಸುವರ್ಣವಾಹನಂಸ್ವಸ್ಥಂ
+ಹರಕೋದಂಡಭಂಜನಮ್|
+ರಣಭೀಮಂಮೃತ್ಯುಮೃತ್ಯುಂ
+ವಿಭೀಷಣವರಪ್ರದಮ್||೧೩೨||
+ಶೇಷಾದ್ರಿವರಸಂವಾಸಂ
+ಮಾಂಗಲ್ಯದಗುಣಾಕರಮ್|
+ಶರಣೇತಪರಿತ್ರಾಣ
+ಯೋಗಕ್ಷೇಮವಹಂನಯಮ್||೧೩೩||
+ದಿವ್ಯೋಪಚಾರಸಂಸೇವ್ಯಂ
+ವಿಪ್ರಪತ್ನೀವರಪ್ರದಮ್|
+ಭಕ್ತಾಜ್ಞಾನಾದಿದೋಷಘ್ನ
+ನಾಮಧೇಯಂಭವಾಂತಕಮ್||೧೩೪||
+ಸುಗ್ರೀವಮಿತ್ರಂಸೌಮಿತ್ರಿ
+ಸೇವಿತಂಹನುಮತ್ಪ್ರಿಯಮ್|
+ಶಬರೀದತ್ತಬದರೀಫಲ-
+ಭೋಕ್ತಾರಮುದ್ಯಮಮ್||೧೩೫||
+ಹೃಸ್ವಮಾಂಡೂಕೇಯನಾಮ-
+ಮುನಿಮಾನಸಖೇಲನಮ್|
+ತೃಣೀಕೃತತೃಣಾವರ್ತ೦
+ಪೂತನಾಜೀವಿತಾಂತಕಮ್||೧೩೬||
+ನಂದಗೋಪಯಶೋದಾಹೃತ್
+ಪಂಕಜೋತ್ಕಚಭಾಸ್ಕರಮ್|
+ಕೋಟಿಸೂರ್ಯೇಂದುಸಂಕಾಶಂ
+ಕಲ್ಯಾಣಾದ್ಭುತವಿಗ್ರಹಮ್||೧೩೭||
+ಉದ್ಯದಾತಿತ್ಯಸಂಕಾಶಂ
+ಜಟಾವಲಯಶೋಭಿತಮ್|
+ಕಾನೀನಂಕರುಣಾಪೂರ್ಣಂ
+ಪ್ರಸನ್ನಮುಖಪಂಕಜಮ್||೧೩೮||
+ತಾಪಸಂತಾಪರಹಿತಂ
+ತಾಪತ್ರಯವಿನಾಶಿನಮ್|
+ಋಣತ್ರಯವಿಮೋಕ್ತಾರಂ
+ಋಷಭಂತಾಪಸಾಶ್ರಿತಮ್||೧೩೯||
+ಮಹಾಭಾರತಕರ್ತಾರಂ
+ಕುರುವಂಶಸಮುದ್ಭವಮ್|
+ಅಷ್ಟಾದಶಪುರಾಣಾಬ್ಜ-
+ಮಾಲಾಕಾರಂಸುಮಾಲಿನಮ್||೧೪೦||
+ವಿಚಿತ್ರಗುಣಸಂಪೂರ್ಣ೦
+ಪವಿತ್ರಚರಿತಾಶ್ರಯಮ್|
+ಸನ್ಮಿತ್ರಂದನುಜಾಮಿತ್ರಂ
+ಜ್ಞಾನಾಭಯದಪಾಣಿನಮ್||೧೪೧||
+ಶ್ರೀಪತಿಂಸತ್ಪತಿಂಶ್ರೀದಂ
+ಅನಂತಶ್ರೀಪ್ರದಾಯಕಮ್|
+ತೇಜೋನಿರ್ಜಿತಬಾಲಾರ್ಕಂ
+ಶ್ರೀಮಂತಂಶ್ರೀಮದಾನನಮ್||೧೪೨||
+ಶ್ರೀವತ್ಸಶೋಭಿತೋರಸ್ಕಂ
+ವನಮಾಲಾವಿಭೂಷಿತಮ್|
+ಮೋಹಿತಾಶೇಷಚಿದ್ರೂಪಂ
+ಪ್ರಪನ್ನಸುರಪಾದಪಮ್||೧೪೩||
+ಸೀತಾರಾಮಂಸ್ವಯಂಜಾತಂ
+ಸತ್ಯವಾಚಂಸಮರ್ಚಿತಮ್|
+ಸುಶೀಲಂಸುಸ್ಮಿತಂಸೌಮ್ಯಂ
+ಸೋಮಂಸತ್ಯವತೀಸುತಮ್||೧೪೪||
+ವಂದೇಭಕ್ತ್ಯಾಮುದಾನಿತ್ಯಂ
+ತರ್ತು೦ದುಸ್ತರಸಂಸೃತಿಮ್|
+ಪ್ರಾರ್ಥಯೇಚಧೃಡಾಂಭಕ್ತಿಂ
+ಶ್ರೀಶೇಶ್ರೀವಾಸವೀಸುತೇ||೧೪೫||
+ಸ್ತೋತ್ರೇಣಾನೇನಯೋನಿತ್ಯಂ
+ಸ್ತೌತಿಸತ್ಯವತೀಸುತಮ್|
+ಸೋಽಭಯಂವಿಂದತೇಜ್ಞಾನಂ
+ಅಂತೇಚಪರಮಾಂಗತಿಮ್||೧೪೬||
+||ಇತಿಶ್ರೀಮದ್ಸುಧೀಂದ್ರತೀರ್ಥಕೃತಂ
+ಶ್ರೀವೇದವ್ಯಾಸಸಹಸ್ರನಾಮಸ್ತೋತ್ರಂಸಂಪೂರ್ಣಮ್||
+
+## English (Roman transliteration)
+
+||śrīvedavyāsa sahasranāmastotram ||
+asyaśrīvedavyāsa sahasranāmastotramaṃtrasya
+brahmāṛṣiḥ, anuṣṭup chaṃdaḥ
+bhagavānśrīvedavyāso devatā
+śrīparamātma prītyarthaṃ pāṭhe viniyogaḥ ||
+|| atha dhyānaṃ ||
+vaṃde devaṃ nigamanikaraiḥ
+stūyamānaṃ munīṃdram |
+śreṣṭhaṃ preṣṭaṃ nikhilavibudhaiḥ
+pūjanīyaṃ manojñam ||
+nityaṃ satyaṃ nijajanamano-
+bhīṣṭadaṃ bhītināśam |
+vedavyāsaṃśubhaguṇanidhiṃ
+jñānadaṃ jñānigamyam ||
+nārāyaṇaṃ nirākāraṃ
+śubhākāraṃ cidākṛtim |
+nirvikalpaṃ nirādhāraṃ
+nirvikāraṃ vikārakam ||1||
+vedavyāsaṃ muniśreṣṭhaṃ
+śukatātaṃ surādhipam |
+vedagamyaṃ vidhātāraṃ
+vidvāṃsaṃ vedavedakam ||2||
+ānaṃdaṃ amarārighnaṃ
+durārādhyaṃ janārdanam |
+ārādhitaṃ surārādhyaṃ
+niraṃjanamanāmayam ||3||
+vedyaṃ vedavidaṃ devaṃ
+vaṃdyaṃ vedāṃtaveditam |
+vāsavītanayaṃ vyāsaṃ
+vāsavānujamīśvaram ||4||
+pītāṃbaraṃ kaṃjanābhaṃ
+ajātātaṃśukastutam |
+vāsudevaṃ vāmadevaṃ
+vāgīśvaramakaṃpinam ||5||
+vedātītaṃ vāgatītaṃ
+vedavāk pratipāditam |
+vedoddharaṃ mīnarūpaṃ
+anirūpyaṃ sadāśivam ||6||
+vedādhāraṃ sadādhāraṃ
+dharāpatimatīṃdriyam|
+vidhiṃ viśvasṛjaṃ viśvaṃ
+dhātāraṃ puruṣottamam ||7||
+jagadādiṃ jagannāthaṃ
+jagadvaṃdyaṃ jagatpatim |
+jagatpālaṃ nṛpaṃcāsyaṃ
+jagatkāraṇakāraṇam ||8||
+padmanābhaṃ sahasrākṣaṃ
+śatānaṃdaṃ sanātanam |
+abhirāmaṃ parātmānaṃ
+vedarājaṃ yadūdvaham ||9||
+hṛṣīkeśaṃ dayāsiṃdhuṃ
+rāmacaṃdraṃ ramādhavam |
+parātparaṃ rāghaveṃdraṃ
+yādaveṃdraṃśubhāvaham ||10||
+vighneśvaraṃ tapomūrtiṃ
+mādhavaṃ madhusūdanam |
+keśavaṃ keśisaṃhāraṃ
+rukmavarṇaṃ mahāmatim ||11||
+utpādakaṃ purāṇajñaṃ
+vāmanaṃ kāminīpriyam |
+goviṃdaṃ gokulānaṃdaṃ
+rājarājamaniṃditam ||12||
+caturbhujaṃ caturvyūhaṃ
+śrīdharaṃśrīvibhāvanam |
+pradyumnaṃ badarīvāsaṃ
+aniruddhaṃ kṛpānidhim ||13||
+satyasvarūpamavyaktaṃ
+caturmukhanutipriyam |
+smitānanaṃ caṃdramukhaṃ
+satyasaṃkalpamacyutam ||14||
+viśvādimadhyanidhanaṃ
+satyabhāmeśamunnatam |
+satyapratiṣṭhamutsāhaṃ
+anādinidhanaṃ param ||15||
+aṃtaryāmiṇamātmānaṃ
+aṃtarātmānamuttamam |
+paramātmānamānaṃdaṃ
+preyasaṃjīvajīvanam ||16||
+kṛṣṇāpriyaṃ jiṣṇu sakhaṃ
+paramaṃ parameṣṭhinam |
+paramānaṃdamudyuktaṃ
+vṛṣṇivaṃśapradīpakam ||17||
+bhaktigamyaṃ māramaṇaṃ
+bhartāraṃ bhaktamuktidam |
+ajñānadūraṃ jñātāraṃ
+anaṃtaśirasaṃ gurum ||18||
+agastyapriyamārādhyaṃ
+ādiṃ paramamaṃgalam |
+aṇumanaṃtanāmānaṃ
+ajñānaharamāgamam ||19||
+jñānātmānaṃ mahāmāyaṃ
+mahāṃtaṃ parameśvaram |
+nirguṇaṃ sadguṇākāraṃ
+māyātītaṃ jagatprabhuṃ ||20||
+parameśaṃ priyaṃ pūrṇa0
+brāhmaṇaṃ brāhmaṇapriyam |
+anaṃtaṃ guṇabhūmānaṃ
+sanakādiprapūjitam ||21||
+dāmodaraṃ damopetaṃ
+rameśaṃ vaॆṃkaṭeśvaram |
+kalyāṇaguṇamīśānaṃ
+kālakālaṃśivastutam ||22||
+brahmaṇyadevaṃ brahmāṇaṃ
+kṣatriyaṃ kṣatriyāṃtakam |
+bhārgavaṃ brāhmaṇaśreṣṭhaṃ
+viśveśaṃ viśvavaṃditam ||23||
+viśvarūpaṃ viśvanāthaṃ
+satsvarūpaṃ guṇākaram |
+sadānaṃdaṃ cidānaṃdaṃ
+vaॆṃkaṭeśaṃ sureśvaram ||24||
+saṃkarṣaṇaṃ nimnanābhiṃ
+jāmadagniṃ murāṃtakam |
+bhūvarāhaṃ bhūpatīṃdraṃ
+bhūpavṛṃdavirājitam ||25||
+bhaktapālaṃ surārighnaṃ
+nṛsiṃhaṃ manoharam |
+doṣadūraṃ doṣanāśaṃ
+bhītināśābhayapradam ||26||
+manoramaṃ mānanīyaṃ
+māratātaṃ madāpaham |
+iṃdireśaṃ suṃdarāṃgaṃ
+kuṃdadaṃtaṃ sukhapradam ||27||
+ariṃdamaṃ mahādevaṃ
+maṃjuvāṇiṃ manomayam |
+viśvaṃbharaṃśaṃbhunāthaṃ
+bhagavaṃtaṃ niyāmakam ||28||
+vidyāpradaṃ prāṇamayaṃ
+ojasvinamadhokṣajam |
+dhanvaṃtariṃ cārunetraṃ
+āyurvedavidaṃ harim ||29||
+jitakrodhaṃ trilokeśaṃ
+vilāsinamanuttamam |
+vasupradaṃ dharmarājaṃ
+stavapriyamayonijam ||30||
+manojavaṃ tīrthakaraṃ
+jitāmitraṃ kṛtāgamam |
+sudarśanaṃ maṃgaladaṃ
+pavamānaṃ balipriyam ||31||
+trivikramaṃ trikālajñaṃ
+caturvedavibhājakam |
+daipāyanaṃ dharmaniṣṭhaṃ
+rāmabhadraṃ munīśvaram ||32||
+śivānaṃdaṃ cidānaṃdaṃ
+pūrṇānaṃdaṃ jitākhilam |
+mahāmakhaṃ mahābhogaṃ
+mahāśaktiṃ mahādyutim ||33||
+śrīnivāsaṃ brahmavidaṃ
+uddhārakamaghāpaham |
+dhanurdharaṃ dhanurvedavidaṃ-
+kāmitakāmadam ||34||
+kamanīyaṃ kāmatātaṃ
+somavaṃśavibhūṣaṇam |
+rāvaṇāriṃ jānakīśaṃ
+rāmaṃ lokamanoharam ||35||
+subrahmaṇyaṃ komalāṃgaṃ
+paramārthaṃ parāyaṇam |
+gadādharaṃśaṃkhapāṇiṃ
+cakrapāṇiṃ narottamam ||36||
+aṃtaraṃgaṃ raṃganāthaṃ
+pāṃḍuraṃgaṃ raghūttamam |
+sītāpatiṃ rukmiṇīśaṃ
+nityānaṃdaṃ jagadgurum ||37||
+kālātītaṃ kaṃjadharaṃ
+kalyāṇadamanirjitam |
+jitārātiṃ jayaṃtāriṃ
+kuṃbhakarṇavidāraṇam ||38||
+bhūtātmānaṃ vijijñāsyaṃ
+mahāviṣṇuṃ malāpaham |
+mālādharaṃ kaṣṭaharaṃ
+ekātmānaṃ kalānidhim ||39||
+ānaṃdinaṃ sahasrolkaṃ
+sahasrādityasannibham |
+auṣadhīśaṃ devadevaṃ
+vaṭurūpaṃ varapradam ||40||
+saṃhartāraṃ prakartāraṃ
+vikartāraṃśrutīśvaram |
+aitareyaṃ mārutīśaṃ
+gokuleśaṃ niraṃtaram ||41||
+niraṃkuśaṃ nirātaṃkaṃ
+nirnimeśaṃ smṛtīśvaram |
+saṃskartāraṃ anirviṇṇaṃ
+avicchinna0 ilāpatim ||42||
+prāṇanāthaṃ preṣṭatamaṃ
+aprameyaṃ bhavodbhavam |
+gaṃgodbhavaṃ gayākṣetra-
+vāsinaṃśrīniketana ||43||
+śāstrayoniṃ poṣitāraṃ
+śāsitāraṃ tamoharam |
+jñānapradaṃ niyaṃtāraṃ
+bhavabaṃdhavimocakam ||44||
+varāhaṃ veṇugopālaṃ
+aruṇaṃ pūrvaṣaḍguṇam |
+agadaṃkāraṃ akrūraṃ
+udāraṃ vedabhāsakam ||45||
+satyavrataṃ pralaṃbaghnaṃ
+makāraṃ bhavamocakam |
+udyamapriyamakṣobhyaṃ
+śiṃśumāraṃ mṛḍārcitam ||46||
+taijasaṃ triguṇātītaṃ
+chaṃdogamyaṃ gatipradam |
+mahīvāsaṃ mahāvīraṃ
+upeṃdraṃ narakāṃtakam ||47||
+vidyādhināthaṃ niṣkāmaṃ
+akāraṃ kapipālakam |
+kapilaṃ natamaṃdāraṃ
+ajitaṃ bhavapūjitam ||48||
+anaṃtaguṇamādityaṃ
+devaṃ paraśudhāriṇam |
+brahmarṣipūjitaṃ kṛṣṇaṃ
+jānakījīvanaṃ raghum ||49||
+jāhnavījanakaṃśāṃtaṃ
+kūrmaṃ patitapāvanam |
+pramāṇapramitaṃ dāṃtaṃ
+praṇatārtiharaṃśamam ||50||
+iṣṭadāyakameṣṭavyaṃ
+prasannavadanaṃ varam |
+anāthapālanaṃ dhīraṃ
+kaṣṭahārakamīpsitam ||51||
+anekamūrtimādhāraṃ
+prājñaṃ varuṇapūjitam |
+dikpālopāsitaṃ gamyaṃ
+upakārakamāśritam ||52||
+vareṇyaṃ kamalānāthaṃ
+prajñānaṃ bhaktavatsalam |
+nāgaśāyinamīśeṣaṃ
+śāṃtidaṃ prājñamānitam ||53||
+lakṣmīpatiṃ dīnabaṃdhuṃ
+vāgīśaṃ vāgviśāradam |
+bhagaghnaṃ puṃḍarīkākṣaṃ
+śāśvataṃśubhalakṣaṇam ||54||
+deveṃdravaṃditaṃ viṣṇuṃ
+caṃdrarāhuśiroharam |
+caṃḍapratāpaṃ dṛṣṭāraṃ
+govardhanadharaṃ damam ||55||
+parājitākhilaṃ turyaṃ
+aniṣṭamaparājitam |
+parabrahmāṇamutkarṣa0
+apāraṃśārṅgadhāriṇam ||56||
+lokābhirāmaṃśrīrāmaṃ
+ramāramaṇaṃ akṣaram |
+devādhidevamo0kāraṃ
+kalpanātītamavyayam ||57||
+prameyatamaṃ acchedyaṃ
+ānaṃdamayamātatam |
+vijñānamayamākāśaṃ
+adhiṣṭhātāramadbhutam ||58||
+suṃdaraṃ jānakījāniṃ
+rāghavaṃ raghunaṃdanam |
+rākṣasānvayasaṃhāraṃ
+tāṭakāghātinaṃ yamaṃ ||59||
+prasanneṃdumukhaṃ kāṃtaṃ
+gopāla0 gopabālakam |
+purāṇapuruṣaṃ kālaṃ
+gopabālakapālakam ||60||
+vasuṃdharāvaraṃ kāmaṃ
+ūrjamaṃḍajavāhanam |
+uccamakṣayatūṇīraṃ
+ūrdhvamītivināśanam ||61||
+cakradāritanakrāsyaṃ
+maṃdarādrividhārakam |
+śāśvatānaṃdadātāraṃ
+śaśvadekasvarūpiṇam ||62||
+śvetadvīpakṛtāvāsaṃ
+carācaraniyāmakam |
+satyavṛteṣṭadaṃ matsyaṃ
+deveṃdramadahāriṇam ||63||
+upāsakeṣṭadātāraṃ
+cāru cāmaravījitam |
+kāḻīyoragadarpaghnaṃ
+balarāmānujaṃ balaṃ ||64||
+kirīṭāṃgadakeyūra-
+hārabhūṣaṇabhūṣitam |
+carācaramanohāri
+muraḻīmadhurasvaram ||65||
+cakriṇaṃ sajjanasakhaṃ
+vaṃditaṃ hanumatprabhum |
+bhājakaṃ siddhidaṃ siddhaṃ
+śāsakaṃśaṃkaraṃśubham ||66||
+auttānapādivaradaṃ
+kalikalmaṣanāśanam |
+kākāsurākṣihartāraṃ
+kharadūṣaṇamāraṇam ||67||
+śrīkaraṃśrīnidhiṃśrīśaṃ
+śreyasaṃ puṇya kīrtanam |
+amṛtaṃ amarārighnaṃ
+abhayaṃśodhakaṃ prabhum ||68||
+vaṃdārujanamaṃdāraṃ
+vṛṃdāvanavihāriṇam |
+vṛṃdārakagaṇādhyakṣaṃ
+vanamālāvibhūṣitam ||69||
+kartāraṃ analaṃ pālaṃ
+aśvatthaṃśokanāśanam |
+prakāśamanaghaṃ bhadraṃ
+samamaurasamujvalam ||70||
+muraḻīgānamādhurya-
+karṣitākhilagokulam |
+ākṛṣṭa gopikāgopacittaṃ
+mohakamohanam ||71||
+āmaraṃ durgamaṃśūraṃ
+amoghaṃ meghasusvaram |
+aciṃtyaṃ kalkinaṃ ghoraṃ
+aṃtakaṃ duritāṃtakam ||72||
+smitamohitabrahmādidevaṃ
+bhāgavatapriyam |
+śaṃkhacakragadāpadmadhāriṇaṃ
+garuḍadhvajam ||73||
+aṃśinaṃ divyakamaṭhaṃ
+kāraṇaṃ karuṇākaram |
+anilaṃ nāradanutaṃ
+kāminaṃ jitamanmathaṃ ||74||
+iccāmātravisṛṣṭāraṃ
+viśvāmitramakhāvanam |
+kamalāpāṃgasaṃtuṣṭa0
+kamalāyatalocanam ||75||
+naṃdagopasutaṃ naṃdaṃ
+līlākeḻīvinodinam |
+vidhīśamukhigīrvāṇayā-
+jñāvirbhūtamakṣayam ||76||
+vidyādharavimoktāraṃ
+veṇugānaviśāradam |
+svaprakāśaṃ vītabhayaṃ
+upāsyaṃ maṃgalāyudham ||77||
+karīṃdravaradaṃśuddhaṃ
+dṛśyaṃ padmāpatīpriyam |
+ahalyoddhārakaṃ bhāvaṃ
+śivaṃ nāgārivāhanam ||78 ||
+subāhumārakaṃ bhīmaṃ
+bhavāṃbodhighaṭodbhavam |
+akrūravaradaṃ bhavyaṃ
+bhīmopāsitavigraham ||79||
+aṃbarāṃtadhṛtiṃ sāṃbatātaṃ
+jāṃbavatīpriyam |
+ayodhyāpālakaṃ vīraṃ
+aghāsuravināśakam ||80||
+karuṇābharaṇaṃ bhūtiṃ
+kabaṃdhoddhārakaṃ dhṛtim |
+kapālipūjitaṃ pūjyaṃ
+jaṭāvalkaladhāriṇam ||81||
+sītācakoriśaśinaṃ
+rukmiṇīcātakāṃbudam |
+satyāmayūrīstanitaṃ
+kāḻiṃdīkokilāmadhum ||82||
+brahmasūtrapraṇītāraṃ
+trātāraṃ trijagatpatim |
+purāṇaṃ puruṣaṃ pāraṃ
+satyaṃ satyaparākramam ||83||
+brahmarṣisevitaṃ brahma
+brahmeśānādisaṃstutam |
+devarṣināradapreṣṭaṃ
+purāṇapratipāditam ||84||
+pāragaṃ jñānadaṃ jñeyaṃ
+mukuṃdaṃ mokṣadāyakam |
+sevyaṃ hāsayutāsyābjaṃ
+ajñānadaṃ adhīśvaram ||85||
+haṃsaṃ sarvavijijñāsaṃ
+līlāmānuṣavigraham |
+pārāśaraṃ parārādhyaṃ
+śiṣṭaṃ vijñānarociṣaṃ ||86||
+yogīṃdraṃ, tyāginaṃ yajñaṃ
+yajñāpūrvapradāyakam |
+yajñeśaṃ yajñabhoktāraṃ
+nityatṛptaṃ raghūdvaham ||87||
+yavanādhipahaṃtāraṃ
+iṃdraṃ iṃdrādivaṃditam |
+kṣayāpasmārarogādi
+nāśakaṃ kṣemadāyakam ||88||
+pṛthuṃ pṛthuguṇaṃ gūḍhaṃ
+pūrvadevabhayānakam |
+yoginaṃ yogadaṃ yogyaṃ
+śāradeṃdumukhaśriyam ||89||
+pūrṇa0 māyāvinaṃ māraṃ
+hiraṇyākṣaniṣūdanam |
+sanatkumāraṃ gatidaṃ
+mucukuṃdeṣṭadāyakam ||90||
+niśācareśasaṃhāraṃ
+niśākaramukhāṃbujam |
+dineśaṃ madhvahṛtkaṃja
+dineśaṃ ravivikramam ||91||
+annamannādamakṣuṇṇaṃ
+bhaktakāryodyamapriyam |
+prapanna pālanarataṃ ravīṃdu-
+nayanaṃ jayam ||92||
+kāmāripūjitaṃ kūṭaṃ
+kākapakṣadharaṃ haram |
+kāruṇyavigrahaṃ kolaṃ
+kāminīkāmadaṃ gatim ||93||
+kāḻiṃdīnāthamajaraṃ
+kumāraṃ kuṃtalālakam |
+kuśala0 kinnaranutaṃ
+kūṭasthaṃ kusumapriyam ||94||
+kevalaṃ kaustubhadharaṃ
+kovidaṃ komalādharam |
+kauraveśvaradarpaghnaṃ
+kṛṣṇāsaṃkaṣṭanāśanam ||95||
+kaivalyadāyakaṃ guhyaṃ
+kausalyotsaṃgakhelanam |
+gīrvāṇavaṃditaṃ gītaṃ
+gahanaṃ guhasevitam ||96||
+kodaṃḍarāmaṃ gaṃbhīraṃ
+geyaṃ gaṃgājalapriyam |
+kīṭamokṣapradaṃ kharva0
+kharaghnaṃ kharanigraham ||97||
+gargapriyaṃ gītarataṃ
+gaṃḍakītīravāsinam |
+gaṃḍakīgarbhasaṃbhūtaṃ
+gaṃdhamādanasevitam ||98||
+guhāpraviṣṭaṃ caturaṃ
+gohitaṃ gatidāyakam |
+gātraṃ gaṃgādharārādhyaṃ
+gurusevāparāyaṇam ||99||
+gopabālapriyaṃ gopī-
+saṃgataṃ naṃdanaṃdanam |
+gopīpriyaṃ ghanānaṃdaṃ
+gopīvastrāpahāriṇam ||100||
+govardhanaṃ ghanaprajñaṃ
+goṣpadīkṛtavāridhim |
+gopabālārthitāśeṣa-
+dāyakaṃ gautamapriyam ||101||
+gaurīramaṇahṛtkaṃja
+sūryaṃ gokulapālakam |
+caturūpaṃ caṃcalākṣaṃ
+cinmayaṃ cālakaṃcalam ||102||
+cayaṃ caturgatiṃ citta-
+hārakasmitasuṃdaram |
+carācaraniyaṃtāraṃ
+carācaramanoharam ||103||
+chaṃdomayaṃ caṃḍabāṇaṃ
+chaṃdogamyaṃ jayapradam |
+cetanaṃ citracaritaṃ
+chāṃdogyapratipāditam ||104||
+jaṭāyumokṣadaṃ juṣṭaṃ
+jyeṣṭhaṃ cāṇūramardanam |
+jaṭāyustutisaṃtuṣṭa0
+svacchaṃdaṃ jāḍyahāriṇam ||105||
+janmamṛtyuharaṃ janma-
+mṛtyudūraṃ jitāmayam |
+japākusumasaṃkāśaṃ
+jāṃbūnadanibhāṃbaram ||106||
+jalakrīḍāsamāsaktaṃ
+jīvajālaniyāmakam |
+jāṃbavatsevitaṃ jānakī-
+priyaṃ tāpatrayāpaham ||107||
+tāpasārādhitaṃ tuṣṭa0
+tārāpatiniṣūdanaṃ |
+tārakaṃ tālabhettāram
+daṃḍakāraṇyavāsinam ||108||
+tattvaṃ tattvavidaṃ tathyaṃ
+toṣakaṃ tattvavedakam |
+tridaśādhipasaṃtoṣa-
+dāyakaṃ danujāṃtakaṃ ||109||
+damanaṃ dānabhoktāraṃ
+dātāraṃ dīnavatsalam |
+dīnabaṃdhuṃ dīnapālaṃ
+daṃtavakravinigraham ||110||
+dayāmayaṃ duḥkhadūraṃ
+duḥkhadaṃ duḥkhanāśanam |
+duḥsahaṃ durdharaṃ dūraṃ
+durdamaṃ dūradarśinam ||111||
+duṣṭaśoṣaṃśiṣṭapoṣaṃ
+durlabhaṃ duritakramam |
+digaṃtakīrti0 darpaghnaṃ
+dikpālaṃ dāsapālakam ||112||
+dordaṃḍanāśitāśeṣa-
+śiṣṭa vairītatiṃ tatam |
+dāsayogakṣemavahaṃ
+devakīvasudevajam ||113||
+devakīvatsalaṃ deva-
+hūtigarbhasamudbhavam |
+devakīlālitaṃ deva-
+devīsaṃghasamarcitam ||114||
+deśakālānavacchinna0
+daśānanaśiroharam |
+dvārakeśaṃ dāśarathiṃ
+dilīpānvayasaṃbhavam ||115||
+dūrīkṛtasvabhārti0
+draupadīmānarakṣakam |
+divyasiṃhaṃ drutagītaṃ
+daityodaravidārakam ||116||
+dattātreyaṃ dharmapālaṃ
+dakṣiṇaṃ dadhivāmanam |
+dharmavedyaṃ dharmaguruṃ
+dharma0dharmiṣṭhapālakam ||117||
+dhīmaṃtaṃ dhārakaṃ dakṣaṃ
+dhṛtadhārya0 dhanādhipam |
+navanītapriyaṃ namyaṃ
+naṃdanaṃ naṃditāmaram ||118||
+naṃditākhilabhūdevaṃ
+nataṃ naṃdakakhaḍginam |
+nīlajīmūtasaṃkāśaṃ
+dhenukāsurabhaṃjanam ||119||
+nirdoṣaṃ nirmalānaṃdaṃ
+naṭanaṃ nityanūtanam |
+nirmalānaṃdadātāraṃ
+nūpurāravasuṃdaram ||120||
+nutituṣṭaṃ nityamuktaṃ
+nigamapratipāditam |
+nāyakaṃ nṛgamoktāraṃ
+nṛsiṃhaṃ pītavāsasam ||121||
+nirliptaṃ nṛpatiṃ puṣṭaṃ
+poṣakaṃ praṇataṃ nutam |
+prapaṃcanāśakaṃ prāṇaṃ
+paṃcaprāṇaniyāmakam ||122||
+prapaṃcasāraṃ pratyakṣaṃ
+prastutaṃ prapitāmaham |
+praṇatākhilakleśaghnaṃ
+prāṇanāthaṃ prabhākaram ||123||
+pramāṇaṃ pūrakaṃ dhīraṃ
+parokṣaṃ pārthasārathim |
+prabhūtaṃ prabhavaṃ prāpyaṃ
+sarvatatvābhimāninam ||124||
+praṇavaṃ paramotkarṣa0
+prakarṣa0 prāṇijīvanam |
+dhyeyaṃ prapannārtiharaṃ
+prasiddhaṃ bādarāyaṇam ||125||
+puṣpālaṃkārasaṃtṛptaṃ
+prasannaṃ phaladaṃ phalam |
+prakṛtyatītaṃ bhūmīśaṃ
+pārijātāpahāriṇaṃ ||126||
+bālakṛṣṇaṃ bālalīlā-
+lolaṃ bharatasevitam |
+phaṇīśaśayanaṃ mānyaṃ
+bhāsakaṃ bhaktavatsalam ||127||
+bhāratīnātharamaṇaṃ
+bhaumāsuravināśinam |
+bhūbhārahāriṇaṃ bhūpa-
+vaṃditaṃ bhūtabhāvanam ||128||
+bhāskaraṃ bhūpatiṃ lakṣyaṃ
+murāriṃ bhīṣmamuktidam |
+yaśodāmodadātāraṃ
+plutaṃ pāpāpahāriṇam ||129||
+muktāśrayaṃ rogadūraṃ
+rasikaṃ roganāśakam |
+yaminaṃ mokṣadaṃ ramyaṃ
+yamalārjuna bhaṃjanam ||130||
+variṣṭhaṃśivadaṃ vajraṃ
+śarmiṣṭhaṃśodhanaṃ vibhum |
+vasiṣṭhaṃśobhanaṃśauriṃ
+siddhārtha0 sarasaṃ saham ||131||
+suvarṇavāhanaṃ svasthaṃ
+harakodaṃḍabhaṃjanam |
+raṇabhīmaṃ mṛtyumṛtyuṃ
+vibhīṣaṇavarapradam ||132||
+śeṣādrivarasaṃvāsaṃ
+māṃgalyadaguṇākaram |
+śaraṇetaparitrāṇa
+yogakṣemavahaṃ nayam ||133||
+divyopacārasaṃsevyaṃ
+viprapatnīvarapradam |
+bhaktājñānādidoṣaghna
+nāmadheyaṃ bhavāṃtakam ||134||
+sugrīvamitraṃ saumitri
+sevitaṃ hanumatpriyam |
+śabarīdatta badarīphala-
+bhoktāramudyamam ||135||
+hṛsvamāṃḍūkeyanāma-
+munimānasakhelanam |
+tṛṇīkṛtatṛṇāvarta0
+pūtanājīvitāṃtakam ||136||
+naṃdagopayaśodāhṛt
+paṃkajotkacabhāskaram |
+koṭisūryeṃdusaṃkāśaṃ
+kalyāṇādbhutavigraham ||137||
+udyadātityasaṃkāśaṃ
+jaṭāvalayaśobhitam |
+kānīnaṃ karuṇāpūrṇaṃ
+prasanna mukhapaṃkajam ||138||
+tāpasaṃtāparahitaṃ
+tāpatrayavināśinam |
+ṛṇatrayavimoktāraṃ
+ṛṣabhaṃ tāpasāśritam ||139||
+mahābhāratakartāraṃ
+kuruvaṃśasamudbhavam |
+aṣṭādaśapurāṇābja-
+mālākāraṃ sumālinam ||140||
+vicitraguṇasaṃpūrṇa0
+pavitracaritāśrayam |
+sanmitraṃ danujāmitraṃ
+jñānābhayadapāṇinam ||141||
+śrīpatiṃ satpatiṃśrīdaṃ
+anaṃtaśrīpradāyakam |
+tejonirjitabālārkaṃ
+śrīmaṃtaṃśrīmadānanam ||142||
+śrīvatsaśobhitoraskaṃ
+vanamālāvibhūṣitam |
+mohitāśeṣacidrūpaṃ
+prapannasurapādapam ||143||
+sītārāmaṃ svayaṃjātaṃ
+satyavācaṃ samarcitam |
+suśīlaṃ susmitaṃ saumyaṃ
+somaṃ satyavatīsutam ||144||
+vaṃde bhaktyāmudānityaṃ
+tartu0 dustarasaṃsṛtim |
+prārthayeca dhṛḍāṃ bhaktiṃ
+śrīśeśrīvāsavīsute ||145||
+stotreṇānena yonityaṃ
+stauti satyavatīsutam |
+so’bhayaṃ viṃdate jñānaṃ
+aṃte ca paramāṃ gatim ||146||
+|| itiśrīmad sudhīṃdratīrthakṛtaṃ
+śrīvedavyāsa sahasranāma stotraṃ saṃpūrṇam ||

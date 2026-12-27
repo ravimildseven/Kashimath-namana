@@ -1,0 +1,58 @@
+# 14. Deepa Namaskara
+
+Source: https://app.kashimoolamath.org/namana/kannada/deepanamaskara · https://app.kashimoolamath.org/namana/english/deepanamaskara
+Archived Dec 27, 2026.
+
+## Kannada
+
+ದೀಪನಮಸ್ಕಾರಮಂತ್ರಃ
+ಶುಭಂಕರೋತುಕಲ್ಯಾಣಮಾರೋಗ್ಯಂಧನಸಂಪದಃ|
+ಶತ್ರುಬುದ್ಧಿವಿನಾಶಾಯದೀಪಜ್ಯೋತಿರ್ನಮೋಽಸ್ತುತೇ||೧||
+
+ಸಾಜ್ಯಂತ್ರಿವರ್ತಿಸಂಯುಕ್ತಂವಹ್ನಿನಾಯೋಜಿತಂಪ್ರಿಯಮ್|
+ಗೃಹಾಣಮಂಗಳಂದೀಪಂತ್ರೈಲೋಕ್ಯತಿಮಿರಾಪಹಮ್||೨||
+
+ಭಕ್ತ್ಯಾದೀಪಂಪ್ರಯಚ್ಛಾಮಿದೇವಾಯಪರಮಾತ್ಮನೇ|
+ತ್ರಾಹಿಮಾಂನಿರಯಾದ್ಘೋರಾದ್ದೀಪಜ್ಯೋತಿರ್ನಮೋಽಸ್ತುತೇ||೩||
+
+ವೇದಪಾಠಾದಿಕಂಸರ್ವಂಶ್ರುತಿಭ್ಯಃಪ್ರಾಪ್ಯಸರ್ವದಾ|
+ದೀಪರೂಪೇಣಸಂಸ್ಥಾಪ್ಯನಮಸ್ಕಾರಃಪ್ರದೀಯತೇ||೪||
+
+ದೀಪದರ್ಶನಾತ್ಪಾಪನಾಶೋಭವತಿಸರ್ವದಾ|
+ತಸ್ಮಾತ್ ಸರ್ವಪ್ರಯತ್ನೇನದೀಪಂಜ್ಯೋತಿರ್ನಮಾಮ್ಯಹಮ್||೫||
+
+ನಮಸ್ಕಾರೋಭವೇದ್ದೀಪದೇವತಾಯೈನಮೋನಮಃ|
+ಸರ್ವಮಂಗಳಮಾಂಗಲ್ಯೇದೀಪೇನಮಸ್ತುತೇ||೬||
+
+ಅಗ್ನಿರ್ಜ್ಯೋತಿರ್ಜ್ಯೋತಿರಗ್ನಿಃಸ್ವಾಹಾ
+ಸೂರ್ಯೋಜ್ಯೋತಿರ್ಜ್ಯೋತಿಃಸೂರ್ಯಃಸ್ವಾಹಾ||೭||
+
+ದೀಪೋಜ್ಯೋತಿಃಪರಂಬ್ರಹ್ಮದೀಪೋಜ್ಯೋತಿರ್ಜನಾರ್ದನಃ|
+ದೀಪೋಹರತುಮೇಪಾಪಂದೀಪಜ್ಯೋತಿರ್ನಮೋಽಸ್ತುತೇ||೮||
+
+## English (Roman transliteration)
+
+dīpanamaskāramantraḥ
+śubhaṃkarotukalyāṇamārogyaṃdhanasaṃpadaḥ |
+śatrubuddhivināśāyadīpajyotirnamo'stute ||1||
+
+sājyaṃtrivartisaṃyuktaṃvahnnināyojitaṃpriyam |
+gṛhāṇamaṅgalaṃdīpaṃtrailokyatimirāpaham ||2||
+
+bhaktyādīpaṃprayacchāmidevāyaparamātmane |
+trāhimāṃnirayādghorāddīpajyotirnamo'stute ||3||
+
+vedapāṭhādikaṃsarvaṃśrutibhyaḥprāpyasarvadā |
+dīparūpeṇasaṃsthāpyanamaskāraḥpradīyate ||4||
+
+dīpadarśanātpāpanāśobhavatisarvadā |
+tasmāt sarvaprayatnenadīpaṃjyotirnamāmyaham ||5||
+
+namaskārobhaveddīpadevatāyainamonamaḥ |
+sarvamaṅgalamāṅgalyedīpenamastute ||6||
+
+agnirjyotirjyotiragniḥsvāhā
+sūryojyotirjyotiḥsūryaḥsvāhā ||7||
+
+dīpoj yotiḥ paraṃ brahma dīpoj yotirjanārdanaḥ |
+dīpoharatumepāpaṃdīpajyotirnamo'stute ||8||

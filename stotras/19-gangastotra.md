@@ -1,0 +1,264 @@
+# 19. Ganga Stotra
+
+Source: https://app.kashimoolamath.org/namana/kannada/gangastotra · https://app.kashimoolamath.org/namana/english/gangastotra
+Archived Dec 27, 2026.
+
+## Kannada
+
+||ಗಂಗಾಸ್ತೋತ್ರಮ್||
+ಯಾಗಂಗಾಭವಭೀತಿಭಂಗಚತುರಾ
+ಭಕ್ತಾವನೇದೀಕ್ಷಿತಾ|
+ವಾಸಿಷ್ಠಾದಿಮಹರ್ಷಿವರ್ಯವರದಾ
+ಗೌರೀಶಮೂರ್ಧ್ನಿಸ್ಥಿತಾ||
+ಯಾರಾಜರ್ಷಿಭಗೀರಥಸ್ಯತಪಸಾ
+ದೀರ್ಘೇಣನೀತಾಭುವಮ್|
+ತಾಂದೇವೀಂಹರಿಪಾದಪಂಕಜಭವಾಂ
+ವಂದೇಸದಾಮಂಗಳಾಂ||೧||
+ಜಯತುಜಯತುಗಂಗಾಸದ್ಗುಣಾಲಂಕೃತಾಂಗೀ
+ಜಯತುಜಯತುದೇವೀದೋಷಸಂಘಾತಿದೂರಾ|
+ಜಯತುಜಯತುಸಿದ್ಧಾಸಿದ್ಧಿಬುದ್ಧಿಪ್ರದಾತ್ರೀ
+ಜಯತುಜಯತುಮಾತಾಪಾಲಿತಾಶೇಷಭಕ್ತಾ||೨||
+ನಮಃಶಿವಾಯೈಗಂಗಾಯೈ
+ಶಿವದಾಯೈನಮೋನಮಃ|
+ಸರ್ವಮಂಗಲದಾಯಿನ್ಯೈ
+ಮಂಗಳಾಯೈನಮೋನಮಃ||೩||
+ಭದ್ರಾಯೈತುಂಗಭದ್ರಾಯೈ
+ಯಮುನಾಯೈನಮೋನಮಃ|
+ಮಂದಾಕಿನ್ಯೈಸುಶೀಲಾಯೈ
+ಭಾಗೀರಥ್ಯೈನಮೋನಮಃ||೪||
+ನಂದಾಯೈಪಾಪಹಾರಿಣ್ಯೈ
+ಗೋದಾವರ್ಯೈನಮೋನಮಃ|
+ಶಾಂತಾಯೈಶಾಂತಿದಾಯಿನ್ಯೈ
+ಜಗನ್ಮಾತ್ರೇನಮೋನಮಃ||೫||
+ಕ್ಷಮಾಯೈದೋಷನಾಶಿನ್ಯೈ
+ನಾರಾಯಣ್ಯೈನಮೋನಮಃ|
+ದಕ್ಷಾಯೈಸರ್ವಕಲ್ಯಾಣ-
+ಗುಣವತ್ಯೈನಮೋನಮಃ||೬||
+ಓಜಸ್ವಿನ್ಯೈಯಶಸ್ವಿನ್ಯೈ
+ತೇಜಸ್ವಿನ್ಯೈನಮೋನಮಃ|
+ಪರಾಯೈವಿಶ್ವಮಿತ್ರಾಯೈ
+ವರಿಷ್ಠಾಯೈನಮೋನಮಃ||೭||
+ಸರ್ವಸ್ಯಾರ್ತಿಹರಾಯ್ಯೆತೇ
+ಸುಖದಾಯೈನಮೋನಮಃ|
+ನಿರ್ಲೇಪಾಯೈನಿರ್ಮಲಾಯೈ
+ವರದಾಯೈನಮೋನಮಃ||೮||
+ಕಲಿಕಲ್ಮಷನಾಶಿನ್ಯೈ
+ದುರಿತಘ್ನ್ಯೈನಮೋನಮಃ|
+ತುಂಗಾಯೈಭವಭಂಗಾಯೈ
+ಸರಸ್ವತ್ಯೈನಮೋನಮಃ||೯||
+ನತಾಯೈನತಪಾಲಿನ್ಯೈ
+ಸದ್ಗುಣಿನ್ಯೈನಮೋನಮಃ|
+ವರಾಯೈವರವರ್ಣಾಯೈ
+ವಿಲಾಸಿನ್ಯೈನಮೋನಮಃ||೧೦||
+ಪ್ರಕೃತ್ಯೈನಕ್ರಯಾನಾಯೈ
+ಪ್ರಬೋಧಿನ್ಯೈನಮೋನಮಃ|
+ಬ್ರಹತ್ಯೈಮುನಿಮಾನ್ಯಾಯೈ
+ಪ್ರಮೋದಿನ್ಯೈನಮೋನಮಃ||೧೧||
+ಭಕ್ತಹೃತ್ಕಂಜವಾಸಿನ್ಯೈ
+ಭಕ್ತಿದಾಯೈನಮೋನಮಃ|
+ಯೋಗಿಧ್ಯೇಯಪದಾಬ್ಜಾಯೈ
+ಯೋಗದಾಯೈನಮೋನಮಃ||೧೨||
+ಪೂಜಿತಾಯೈಸಂಸ್ತುತಾಯೈ
+ಮಾನಿತಾಯೈನಮೋನಮಃ|
+ಸಿದ್ಧಾಯೈಸಿದ್ಧಪೂಜ್ಯಾಯೈ
+ಸಿದ್ಧಿದಾಯೈನಮೋನಮಃ||೧೩||
+ಬುದ್ಧಾಯೈದೋಷದೂರಾಯೈ
+ಬುದ್ಧಿದಾಯೈನಮೋನಮಃ|
+ವಿಷ್ಣುಪಾದೋದ್ಭವಾಯೈತೇ
+ಭೀಷ್ಮಮಾತ್ರೇನಮೋನಮಃ||೧೪||
+ಹರಿಭಕ್ತಿಪ್ರದಾಯೈತೇ
+ವಿಹಾರಿಣ್ಯೈನಮೋನಮಃ|
+ದಶಪಾಪಹರಾಯೈತೇ
+ನಿರ್ದೋಷಾಯೈನಮೋನಮಃ||೧೫||
+ಭಕ್ತವಾತ್ಸಲ್ಯಪೂರ್ಣಾಯೈ
+ಮೋಕ್ಷದಾಯೈನಮೋನಮಃ|
+ಸೇವಿತಾಯೈಸೇವಕೇಷ್ಟ
+ದಾಯಿನ್ಯೈತೇನಮೋನಮಃ||೧೬||
+ಭವ್ಯಾಯೈಭವ್ಯರೂಪಿಣ್ಯೈ
+ನಿತ್ಯಾಯೈತೇನಮೋನಮಃ|
+ಉದಾರಗುಣಶಾಲಿನ್ಯೈ
+ಸಮಾಯೈತೇನಮೋನಮಃ||೧೭||
+ಭುವನತ್ರಯವಾಸಿನ್ಯೈ
+ದಿವ್ಯಾಯೈತೇನಮೋನಮಃ|
+ಆಶ್ರಿತಾಯೈಸದಾನಂದ
+ಚಿದ್ರೂಪಾಯೈನಮೋನಮಃ||೧೮||
+ಹೃಷ್ಟಾಯೈತುಷ್ಟಿದಾಯಿನ್ಯೈ
+ಪೋಷಿಣ್ಯೈತೇನಮೋನಮಃ|
+ವಿಶುದ್ಧಾಯೈಶುದ್ಧಿದಾಯೈ
+ಸ್ಥಿರಾಯೈತೇನಮೋನಮ್ಃ||೧೯||
+ಧರಾಯೈಧೃತಲೋಕಾಯೈ
+ಪ್ರಕೃಷ್ಟಾಯೈನಮೋನಮಃ|
+ಶ್ರೇಷ್ಠಾಯೈಶಿಷ್ಟಪಾಲಾಯೈ
+ಶರ್ಮಿಷ್ಠಾಯೈನಮೋನಮಃ||೨೦||
+ವಿಶಾಲಾಕ್ಷ್ಯೈವಿಶಿಷ್ಟಾಯೈ
+ಸುರೂಪಾಯೈನಮೋನಮಃ|
+ಜಯಾಯೈಜಿತಕಾಮಾಯೈ
+ವಿಜಯಾಯೈನಮೋನಮಃ||೨೧||
+ತಾಪತ್ರಯವಿದೂರಾಯೈ
+ಮೋದದಾತ್ರೈನಮೋನಮಃ|
+ಮಹಾದೇವೈಮಹಾದೇವ
+ವಲ್ಲಭಾಯೈನಮೋನಮಃ||೨೨||
+ಶೋಕಮೋಹಹರಾಯೈತೇ
+ಧರ್ಮಿಷ್ಠಾಯೈನಮೋನಮಃ|
+ಪ್ರಸನ್ನವದನಾಯೈತೇ
+ಸುರನದ್ಯೈನಮೋನಮಃ||೨೩||
+ಆರ್ಯಾಯೈಜಿತದೋಷಾಯೈ
+ಪರಮಾಯೈನಮೋನಮಃ|
+ಲೋಕಕಲ್ಯಾಣಕಾರಿಣ್ಯೈ
+ನಗಜಾಯೈನಮೋನಮಃ||೨೪||
+ನರ್ಮದಾಯೈವರೇಣ್ಯಾಯೈ
+ಶರ್ಮದಾಯೈನಮೋನಮಃ|
+ಸುಧಾಮಧುರತೋಯಾಯೈ
+ಕೃಷ್ಣಾಯೈತೇನಮೋನಮಃ||೨೫||
+ಸರ್ವಗೀರ್ವಾಣಪೂಜ್ಯಾಯೈ
+ನೇತ್ರಾವತ್ಯೈನಮೋನಮಃ|
+ಸಗರಾತ್ಮಜಮೋಕ್ಷಾಯೈ
+ಮಹಾನದ್ಯೈನಮೋನಮಃ||೨೬||
+ಏವಂಸ್ತುತಾನತಾಗಂಗಾ
+ನಾಶಯತ್ಯಖಿಲಂಮಲಮ್|
+ಕಲಿಕಲ್ಮಷಸಂಜಾತಂ
+ಜನ್ಮಜನ್ಮಾರ್ಜಿತಂತಥಾ||೨೭||
+ಗಂಗೇಪ್ರಸೀದದೇವೇಶಿ
+ದಯಯಾಪಾಹಿಸನ್ನತಾನ್|
+ಧರ್ಮೇಶ್ರದ್ಧಾಂಹರೌಭಕ್ತಿಂ
+ಗುರೌಪ್ರೀತಿಂಚದೇಹಿನಃ||೨೮||
+ಶ್ರೀಶಪ್ರಿಯೇಶ್ರೀಪತಿಪಾದಪದ್ಮ
+ಪ್ರಕ್ಷಾಲನಪ್ರಾಪ್ತವಿಚಿತ್ರಶಕ್ತೇ|
+ಕ್ಷಣೇನಸರ್ವಂಕುರುಷೇಪವಿತ್ರಂ
+ಪ್ರಸೀದಗಂಗೇಪರಿಪಾಹಿಸರ್ವಾನ್||೨೯||
+ಕಲ್ಯಾಣಗುಣಸಂಪೂರ್ಣೇ
+ಸರ್ವಸೌಭಾಗ್ಯದಾಯಿನಿ|
+ಸಹಸ್ರಶಃಪ್ರಣಾಮೋಽಸ್ತು
+ಪ್ರಸೀದಪರಮೇಶ್ವರಿ||೩೦||
+||ಇತಿಶ್ರೀಮದ್ಸುಧೀಂದ್ರತೀರ್ಥಕೃತಂ
+ಶ್ರೀಗಂಗಾಸ್ತೋತ್ರಂಸಂಪೂರ್ಣಮ್||
+
+## English (Roman transliteration)
+
+|| gaṃgā stotram ||
+yā gaṃgā bhavabhītibhaṃgacaturā
+bhaktāvane dīkṣitā |
+vāsiṣṭhādimaharṣivaryavaradā
+gaurīśamūrdhnisthitā ||
+yā rājarṣibhagīrathasya tapasā
+dīrgheṇa nītābhuvam |
+tāṃ devīṃ haripādapaṃkajabhavāṃ
+vaṃde sadāmaṃgalām ||1||
+jayatu jayatu gaṃgā sadguṇālaṃkṛtāṃgī
+jayatu jayatu devī doṣasaṃghātidūrā |
+jayatu jayatu siddhā siddhibuddhipradātrī
+jayatu jayatu mātā pālitāśeṣa bhaktā ||2||
+namaḥ śivāyai gaṃgāyai
+śivadāyai namo namaḥ |
+sarvamaṃgaladāyinyai
+maṃgalāyai namo namaḥ ||3||
+bhadrāyai tuṃgabhadrāyai
+yamunāyai namo namaḥ |
+maṃdākinyai suśīlāyai
+bhāgīrathyai namo namaḥ ||4||
+naṃdāyai pāpahāriṇyai
+godāvaryai namo namaḥ |
+śāṃtāyai śāṃtidāyinyai
+jaganmātre namo namaḥ ||5||
+kṣamāyai doṣanāśinyai
+nārāyaṇyai namo namaḥ |
+dakṣāyai sarvakalyāṇa-
+guṇavatyai namo namaḥ ||6||
+ojasvinyai yaśasvinyai
+tejasvinyai namo namaḥ |
+parāyai viśvamitrāyai
+variṣṭhāyai namo namaḥ ||7||
+sarvasyārtiharāyye te
+sukhadāyai namo namaḥ |
+nirlepāyai nirmalāyai
+varadāyai namo namaḥ ||8||
+kalikalmaṣanāśinyai
+duritaghnyai namo namaḥ |
+tuṃgāyai bhavabhaṃgāyai
+sarasvatyai namo namaḥ ||9||
+natāyai natapālinyai
+sadguṇinyai namo namaḥ |
+varāyai varavarṇāyai
+vilāsinyai namo namaḥ ||10||
+prakṛtyai nakrayānāyai
+prabodhinyai namo namaḥ |
+brahatyai munimānyāyai
+pramodinyai namo namaḥ ||11||
+bhaktahṛtkaṃjavāsinyai
+bhaktidāyai namo namaḥ |
+yogidhyeyapadābjāyai
+yogadāyai namo namaḥ ||12||
+pūjitāyai saṃstutāyai
+mānitāyai namo namaḥ |
+siddhāyai siddhapūjyāyai
+siddhidāyai namo namaḥ ||13||
+buddhāyai doṣadūrāyai
+buddhidāyai namo namaḥ |
+viṣṇupādodbhavāyai te
+bhīṣmamātre namo namaḥ ||14||
+haribhaktipradāyai te
+vihāriṇyai namo namaḥ |
+daśapāpaharāyai te
+nirdoṣāyai namo namaḥ ||15||
+bhaktavātsalyapūrṇāyai
+mokṣadāyai namo namaḥ |
+sevitāyai sevakeṣṭa
+dāyinyaite namo namaḥ ||16||
+bhavyāyai bhavyarūpiṇyai
+nityāyai te namo namaḥ |
+udāra guṇaśālinyai
+samāyai te namo namaḥ ||17||
+bhuvanatrayavāsinyai
+divyāyai te namo namaḥ |
+āśrītāyai sadānaṃda
+cidrūpāyai namo namaḥ ||18||
+hṛṣṭāyai tuṣṭidāyinyai
+poṣiṇyai te namo namaḥ |
+viśuddhāyai śuddhidāyai
+sthirāyai te namo namḥ ||19||
+dharāyai dhṛtalokāyai
+prakṛṣṭāyai namo namaḥ |
+śreṣṭhāyai śiṣṭapālāyai
+śarmiṣṭhāyai namo namaḥ ||20||
+viśālākṣyai viśiṣṭāyai
+surūpāyai namo namaḥ |
+jayāyai jitakāmāyai
+vijayāyai namo namaḥ ||21||
+tāpatrayavidūrāyai
+modadātrai namo namaḥ |
+mahādevai mahādeva
+vallabhāyai namo namaḥ ||22||
+śokamohaharāyai te
+dharmiṣṭhāyai namo namaḥ |
+prasannavadanāyai te
+suranadyai namo namaḥ ||23||
+āryāyai jitadoṣāyai
+paramāyai namo namaḥ |
+lokakalyāṇakāriṇyai
+nagajāyai namo namaḥ ||24||
+narmadāyai vareṇyāyai
+śarmadāyai namo namaḥ |
+sudhamadhuratoyāyai
+kṛṣṇāyai te namo namaḥ ||25||
+sarvagīrvāṇapūjyāyai
+netrāvatyai namo namaḥ |
+sagarātmajamokṣāyai
+mahānadyai namo namaḥ ||26||
+evaṃ stutā natā gaṃgā
+nāśayatyakhilaṃ malam |
+kalikalmaṣasaṃjātaṃ
+janmajanmārjitaṃ tathā ||27||
+gaṃge prasīda deveśi
+dayayā pāhi sannatān |
+dharme śraddhāṃ harau bhaktiṃ
+gurau prītiṃ ca dehinaḥ ||28||
+śrīśapriye śrīpatipādapadma
+prakṣālanaprāptavicitraśakte |
+kṣaṇena sarvaṃ kuruṣe pavitraṃ
+prasīda gaṃge paripāhi sarvān ||29||
+kalyāṇaguṇasaṃpūrṇe
+sarvasaubhāgyadāyini |
+sahasraśaḥ praṇāmo’stu
+prasīda parameśvari ||30||
+|| iti śrīmad sudhīṃdra tīrtha kṛtaṃ
+śrī gaṃgā stotraṃ saṃpūrṇam ||

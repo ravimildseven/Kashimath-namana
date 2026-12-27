@@ -1,0 +1,62 @@
+# 30. Laghu Vayu Stotram
+
+Source: https://app.kashimoolamath.org/namana/kannada/laghuvayu · https://app.kashimoolamath.org/namana/english/laghuvayu
+Archived Dec 27, 2026.
+
+## Kannada
+
+||ಲಘುವಾಯುಸ್ತುತಿಃ||
+ವಾಸುದೇವಂಸದಾನಂದತೀರ್ಥಂ
+ನಂದಸಂದೋಹಸಂಧಾನಶೀಲಮ್|
+ಸ್ವಾಮಿನಂಸಚ್ಚಿದಾನಂದರೂಪಂ
+ನಂದಾಯಾಮೋ ವಯಂನಂದತೀರ್ಥಮ್||೧||
+ಶ್ರೀಹನೂಮಂತಮೇಕಾಂತಭಾಜಂ
+ರಾಘವಶ್ರೀಪದಾಂಭೋಜಭೃಂಗಮ್|
+ಮಾರುತಿಂಪ್ರಾಣಿನಾಂಪ್ರಾಣಭೂತಂ
+ನಂದಯಾಮೋವಯಂನಂದತೀರ್ಥಮ್||೨||
+ಭೀಮರೂಪಂಪರಂಪೀತವಾಸಂ
+ಭಾರತಂಭಾರತಶ್ರೀಲಲಾಮಮ್|
+ಭೂಭರಧ್ವಂಸಿನಂಭಾರತೀಶಂ
+ನಂದಯಾಮೋವಯಂನಂದತೀರ್ಥಮ್||೩||
+ದೇವಚೂಡಾಮಣಿಂಪೂರ್ಣಬೋಧಂ
+ಕೃಷ್ಣಪಾದಾರವಿಂದೈಕದಾಸಮ್|
+ಚಿತ್ತಚಿಂತಾಮಣಿಂಪೂರ್ಣಭಾಜಾಂ
+ನಂದಯಾಮೋವಯಂನಂದತೀರ್ಥಮ್||೪||
+ಮಾಯಿಗೋಮಾಯುಮಾಯಾಂಧಕಾರ
+ಧ್ವಂಸಮಾರ್ತಾಂಡಮೂರ್ತೀಯಮಾನಮ್|
+ಸಜ್ಜನಾನಂದಸಂದೋಹಧೇನುಂ
+ನಂದಯಾಮೋವಯಂನಂದತೀರ್ಥಮ್||೫||
+ಇಂದಿರಾಕಾಂತಮಾನಂದಮೂರ್ತಿಂ
+ಸುಂದರೀಮಿಂದಿರಾಮಿಂದುಕಾಂತಿಮ್|
+ದಾಸಮೇಕಂತಥಾತತ್ತ್ವದೀಪಂ
+ನಂದಯಾಮೋವಯಂನಂದತೀರ್ಥಮ್||೬||
+|| ಇತಿಲಘುವಾಯುಸ್ತುತಿಃಸಂಪೂರ್ಣಮ್||
+
+## English (Roman transliteration)
+
+|| laghuvāyu stutiḥ ||
+vāsudevaṃ sadānaṃdatīrthaṃ
+naṃdasaṃdohasaṃdhāna śīlam |
+svāminaṃsaccidānaṃdarūpaṃ
+naṃdāyāmo vayaṃ naṃdatīrtham ||1||
+śrīhanūmaṃtamekāṃtabhājaṃ
+rāghava śrīpadāṃbhojabhṛṃgam |
+mārutiṃ prāṇināṃ prāṇabhūtaṃ
+naṃdayāmo vayaṃ naṃda tīrtham ||2||
+bhīmarūpaṃ paraṃ pītavāsaṃ
+bhārataṃ bhārataśrīlalāmam |
+bhūbharadhvaṃsinaṃ bhāratīśaṃ
+naṃdayāmo vayaṃ naṃdatīrtham ||3||
+devacūḍāmaṇiṃ pūrṇabodhaṃ
+kṛṣṇapādāraviṃdaikadāsam |
+cittaciṃtāmaṇiṃ pūrṇabhājāṃ
+naṃdayāmo vayaṃ naṃdatīrtham ||4||
+māyigomāyumāyāṃdhakāra
+dhvaṃsamārtāṃḍamūrtīyamānam |
+sajjanānaṃdasaṃdohadhenuṃ
+naṃdayāmo vayaṃ naṃdatīrtham ||5||
+iṃdirākāṃtamānaṃdamūrtiṃ
+suṃdarīmiṃdirāmiṃdukātim |
+dāsamekaṃ tathā tattvadīpaṃ
+naṃdayāmo vayaṃ naṃdatīrtham ||6||
+|| iti laghuvāyustutiḥsaṃpūrṇam ||

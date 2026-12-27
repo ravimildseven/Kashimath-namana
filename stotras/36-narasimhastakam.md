@@ -1,0 +1,88 @@
+# 36. Narasimha Ashtakam
+
+Source: https://app.kashimoolamath.org/namana/kannada/narasimhastakam · https://app.kashimoolamath.org/namana/english/narasimhastakam
+Archived Dec 27, 2026.
+
+## Kannada
+
+||ಶ್ರೀನೃಸಿಂಹಾಷ್ಟಕಮ್||
+ಶ್ರೀಪತಿಂವಿಧೀಶಶಕ್ರದೇವವೃಂದವಂದಿತಂ
+ವತ್ಸಗೌತಮಾತ್ರಿಕಶ್ಯಪಾದಿಯೋಗಿಪೂಜಿತಮ್|
+ಭಕ್ತವರ್ಯದೈತ್ಯರಾಜಪುತ್ರಸಂತತಾರ್ಚಿತಂ
+ಶ್ರೀಕರಂನೃಸಿಂಹಮಾಶ್ರಯೇದಯಾಘನಂಹರಿಂ||೧||
+ಅದ್ಭುತಾಕೃತಿಂನರಂಹರಿಂಪರಾತ್ಪರಂಪ್ರಭುಂ
+ಭದ್ರಮುಗ್ರರೂಪಿಣಂನತೇಷ್ಟವತ್ಸಲಂವಿಭುಂ|
+ಭಕ್ತಮೋಹನಂಸುರಾರಿಭೀಷಣಂಮುರಾಂತಕಂ
+ಶ್ರೀಕರಂನೃಸಿಂಹಮಾಶ್ರಯೇದಯಾಘನಂಹರಿಂ||೨||
+ವೇದವೇದಿತಾರ್ಥತತ್ವಗಮ್ಯರೂಪಮವ್ಯಯಂ
+ನಿರ್ಮಲಂನಿರಾಮಯಂಪ್ರತೀತಿದೂರಮೀಶ್ವರಂ|
+ನಿರ್ಗುಣಂಸಮಸ್ತದಿವ್ಯಸದ್ಗುಣಾಕರಂಪರಂ
+ಶ್ರೀಕರಂನೃಸಿಂಹಮಾಶ್ರಯೇದಯಾಘನಂಹರಿಂ||೩||
+ಸೂರ್ಯಚಂದ್ರಲೋಚನಂತ್ರಿಲೋಚನೇನಪೂಜಿತಂ
+ಸಿಂಹವಿಕ್ರಮಂತ್ರಿವಿಕ್ರಮಂತ್ರಿಲೋಕಪಾಲಕಂ|
+ಅಕ್ರಮಾದಿದೋಷಪೂರ್ಣದುಷ್ಟಮಾರಣಕ್ರಮಂ
+ಶ್ರೀಕರಂನೃಸಿಂಹಮಾಶ್ರಯೇದಯಾಘನಂಹರಿಂ||೪||
+ಮೇಘನಾದಶಂಖಿನಂಸುರಾರಿಘಾತಿಚಕ್ರಿಣಂ
+ದೈತ್ಯಜಾನುದಾರಿಣೀಗದಾಯುತಂರಮಾಪ್ರಿಯಂ|
+ಕಾಮಲೋಭಮೋಹಕೋಪನಾಶಿಪದ್ಮಭೂಷಿತಂ
+ಶ್ರೀಕರಂನೃಸಿಂಹಮಾಶ್ರಯೇದಯಾಘನಂಹರಿಂ||೫||
+ಅಪ್ರಮೇಯಮಚ್ಯುತಂಸಮಸ್ತವೇದಸಂಸ್ತುತಂ
+ಭಕ್ತಿಲಭ್ಯದಿವ್ಯದೃಷ್ಟಿಗೋಚರಂತ್ವತೀಂದ್ರಿಯಂ|
+ತತ್ವಮೇಕಮದ್ಭುತಂಸಮನಸ್ತಜೀವಜೀವನಂ
+ಶ್ರೀಕರಂನೃಸಿಂಹಮಾಶ್ರಯೇದಯಾಘನಂಹರಿಂ||೬||
+ದಾನವಾರಿಪೋಷಣಂಸುರಾರಿವಂಶಶೋಷಣಂ
+ಇಂದ್ರಿಯೇಶಮಿಂದಿರಾಪತಿಂಹೃದಬ್ಜವಾಸಿನಂ|
+ಕಾದಿಶೀಮಠೀಯಸರ್ವಯೋಗಿವರ್ಯಪೂಜಿತಂ
+ಶ್ರೀಕರಂನೃಸಿಂಹಮಾಶ್ರಯೇದಯಾಘನಂಹರಿಂ||೭||
+ಭಕ್ತಭೀಷ್ಮಮುಕ್ತಿದಂವಿಭೀಷಣಾಭಯಪ್ರದಂ
+ಕಾದಿಶೀಮಠೀಯರಾಘವೇಂದ್ರನೇತ್ರಗೋಚರಂ|
+ಪನ್ನಗಾರಿವಾಹನಂಭುಜಂಗರಾಜಶಾಯಿನಂ
+ಶ್ರೀಕರಂನೃಸಿಂಹಮಾಶ್ರಯೇದಯಾಘನಂಹರಿಂ||೮||
+ಕಾಶೀಮಠೀಯಸುಕೃತೀಂದ್ರಯತೀಂದ್ರಪಾದ-
+ಪ್ರೇಮಾಭಿಲಾಷುಕಸುಧೀಂದ್ರಯತಿಪ್ರಣೀತಂ|
+ಸ್ತೋತ್ರಂಪಠನ್ನರಹರೇರ್ನಿಯತಂಮನುಷ್ಯಃ
+ಪ್ರಾಪ್ನೋತಿಭಕ್ತಿಮತುಲಾಂಗರುಡಧ್ವಜಸ್ಯ||೯||
+ಇತೀಶ್ರೀಮತ್ಸುಧೀಂದ್ರತೀರ್ಥಕೃತಂ
+ಶ್ರೀನೃಸಿಂಹಾಷ್ಟಕಂಸಂಪೂರ್ಣಮ್
+
+## English (Roman transliteration)
+
+|| shrī nrisiṃhāshṭakam ||
+shrīpatiṃ vidhīshashakradevavriṃdavaṃditaṃ
+vatsagautamātrikashyapādiyogipūjitam |
+bhaktavaryadaityarājaputrasaṃtatārchitaṃ
+shrīkaraṃ nrisiṃhamāshraye dayāghanaṃ hariṃ ||1||
+adbhutākritiṃ naraṃ hariṃ parātparaṃ prabhuṃ
+bhadramugrarūpiṇaṃ nateshṭavatsalaṃ vibhuṃ |
+bhaktamohanaṃ surāribhīshaṇaṃmurāṃtakaṃ
+shrīkaraṃ nrisiṃhamāshraye dayāghanaṃ hariṃ ||2||
+vedaveditārthatatvagamyarūpamavyayaṃ
+nirmalaṃ nirāmayaṃ pratītidūramīshvaraṃ |
+nirguṇaṃ samastadivyasadguṇākaraṃ paraṃ
+shrīkaraṃ nrisiṃhamāshraye dayāghanaṃ hariṃ ||3||
+sūryachaṃdralochanaṃ trilochanena pūjitaṃ
+siṃhavikramaṃ trivikramaṃ trilokapālakaṃ |
+akramādidoshapūrṇadushṭamāraṇakramaṃ
+shrīkaraṃ nrisiṃhamāshraye dayāghanaṃ hariṃ ||4||
+meghanādashaṃkhinaṃ surārighātichakriṇaṃ
+daityajānudāriṇīgadāyutaṃ ramāpriyaṃ |
+kāmalobhamohakopanāshipadmabhūshitaṃ
+shrīkaraṃ nrisiṃhamāshraye dayāghanaṃ hariṃ ||5||
+aprameyamachyutaṃ samastaveda saṃstutaṃ
+bhaktilabhyadivyadrishṭigocharaṃ tvatīṃdriyaṃ |
+tatvamekamadbhutaṃ samanastajīvajīvanaṃ
+shrīkaraṃ nrisiṃhamāshraye dayāghanaṃ hariṃ ||6||
+dānavāriposhaṇaṃ surārivaṃshashoshaṇaṃ
+iṃdriyeshamiṃdirāpatiṃ hridabjavāsinaṃ |
+kādishīmaṭhīyasarvayogivaryapūjitaṃ
+shrīkaraṃ nrisiṃhamāshraye dayāghanaṃ hariṃ ||7||
+bhaktabhīshmamuktidaṃ vibhīshaṇābhayapradaṃ
+kādishīmaṭhīyarāghaveṃdranetragocharaṃ |
+pannagārivāhanaṃ bhujaṃgarājashāyinaṃ
+shrīkaraṃ nrisiṃhamāshraye dayāghanaṃ hariṃ ||8||
+kāshīmaṭhīyasukritīṃdrayatīṃdrapāda-
+premābhilāshukasudhīṃdrayatipraṇītaṃ |
+stotraṃ paṭhannaraharerniyataṃ manushyaḥ
+prāpnoti bhaktimatulāṃ garuḍadhvajasya ||9||
+itī shrīmat sudhīndratīrthakritaṃ
+shrīnrisiṃhāshṭakaṃ saṃpūrṇam

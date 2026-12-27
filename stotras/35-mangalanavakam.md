@@ -1,0 +1,84 @@
+# 35. Mangala Navakam
+
+Source: https://app.kashimoolamath.org/namana/kannada/mangalanavakam · https://app.kashimoolamath.org/namana/english/mangalanavakam
+Archived Dec 27, 2026.
+
+## Kannada
+
+||ಮಂಗಲನವಕಮ್||
+ಶುಕ್ಲಾಂಬರಧರಂವಿಷ್ಣುಂ
+ಶಶಿವರ್ಣಂಚತುರ್ಭುಜಮ್|
+ಪ್ರಸನ್ನವದನಂಧ್ಯಾಯೇ
+ಸರ್ವವಿಘ್ನೋಪಶಾಂತಯೇ||೧||
+ಆಪದಾಮಪಹರ್ತಾರಂ
+ದಾತಾರಂಸರ್ವಸಂಪದಾಮ್|
+ಲೋಕಾಭಿರಾಮಂಶ್ರೀರಾಮಂ
+ಭೂಯೋಭೂಯೋನಮಾಮ್ಯಹಮ್||೨||
+ವ್ಯಾಸಂವಸಿಷ್ಠನಪ್ತಾರಂ
+ಶಕ್ತೇಃಪೌತ್ರಮಕಲ್ಮಷಮ್|
+ಪರಾಶರಾತ್ಮಜಂವಂದೇ
+ಶುಕತಾತಂತಪೋನಿಧಿಮ್||೩||
+ಕಲ್ಯಾಣಾದ್ಭುತಗಾತ್ರಾಯ
+ಕಾಮಿತಾರ್ಥಪ್ರದಾಯಿನೇ|
+ಶ್ರೀಮದ್ವೇಂಕಟನಾಥಾಯ
+ಶ್ರೀನಿವಾಸಾಯತೇನಮಃ||೪||
+ಶರಣಾಗತದೀನಾರ್ತ
+ಪರಿತ್ರಾಣಪರಾಯಣೇ|
+ಸರ್ವಸ್ಯಾರ್ತಿಹರೇದೇವಿ
+ನಾರಾಯಣಿನಮೋಸ್ತುತೇ||೫||
+ಕೃಷ್ಣಾಯವಾಸುದೇವಾಯ
+ಹರಯೇಪರಮಾತ್ಮನೇ|
+ಪ್ರಣತಕ್ಲೇಶನಾಶಾಯ
+ಗೋವಿಂದಾಯನಮೋನಮಃ||೬||
+ಅಭೀಪ್ಸಿತಾರ್ಥಸಿಧ್ಯರ್ಥಂ
+ಪೂಜಿತೋಯಃಸುರಾಸುರೈಃ|
+ಸರ್ವವಿಘ್ನಹರಸ್ತಸ್ಮೈ
+ಗಣಾಧಿಪತಯೇನಮಃ||೭||
+ಅಂಜನಾನಂದನಂವೀರಂ
+ಜಾನಕೀಶೋಕನಾಶನಮ್|
+ಕಪೀಶಮಕ್ಷಹಂತಾರಂ
+ವಂದೇಲಂಕಾಭಯಂಕರಮ್||೮||
+ಪಕ್ಷಿರಾಜನಮಸ್ತುಭ್ಯಂ
+ಕೃಪಾದೃಷ್ಟ್ಯಾವಲೋಕಯ|
+ದೇಹಿ ನಸ್ತವದಾಸೇಭ್ಯಃ
+ದಯಾಶ್ರದ್ಧಾದಿಸದ್ಗುಣಾನ್||೯||
+
+## English (Roman transliteration)
+
+|| maṃgala navakam ||
+śuklāṃbaradharaṃ viṣṇuṃ
+śaśivarṇaṃ caturbhujam |
+prasannavadanaṃ dhyāye
+sarva vighnopaśāṃtaye ||1||
+āpadāmapahartāraṃ
+dātāraṃ sarvasaṃpadām |
+lokābhirāmaṃ śrīrāmaṃ
+bhūyo bhūyo namāmyaham ||2||
+vyāsaṃ vasiṣṭhanaptāraṃ
+śakteḥ pautramakalmaṣam |
+parāśarātmajaṃ vaṃde
+śukatātaṃ taponidhim ||3||
+kalyāṇādbhutagātrāya
+kāmitārthapradāyine |
+śrīmadveṃkaṭanāthāya
+śrīnivāsāya te namaḥ ||4||
+śaraṇāgatadīnārta
+paritrāṇaparāyaṇe |
+sarvasyārtihare devi
+nārāyaṇi namostute ||5||
+kṛṣṇāya vāsudevāya
+haraye paramātmane |
+praṇatakleśanāśāya
+goviṃdāya namo namaḥ ||6||
+abhīpsitārtha sidhyarthaṃ
+pūjito yaḥ surāsuraiḥ |
+sarvavighnaharastasmai
+gaṇādhipataye namaḥ ||7||
+aṃjanānaṃdanaṃ vīraṃ
+jānakī śokanāśanam |
+kapīśamakṣahaṃtāraṃ
+vaṃde laṃkā bhayaṃkaram ||8||
+pakṣirāja namastubhyaṃ
+kṛpādṛṣṭyāvalokaya |
+dehi nastava dāsebhyaḥ
+dayā śraddhādi sadguṇān ||9||

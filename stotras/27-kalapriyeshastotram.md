@@ -1,0 +1,96 @@
+# 27. Kala Priyesha Stotram
+
+Source: https://app.kashimoolamath.org/namana/kannada/kalapriyeshastotram · https://app.kashimoolamath.org/namana/english/kalapriyeshastotram
+Archived Dec 27, 2026.
+
+## Kannada
+
+||ಶ್ರೀಕಾಲಪ್ರಿಯೇಶಸ್ತೋತ್ರಮ್||
+ವಿಧೀಶಮುಖಗೀರ್ವಾಣ-
+ಯಾಚನಾಫಲಮದ್ಭುತಮ್|
+ದಿವ್ಯಭಾಸಂಭಜೇವ್ಯಾಸಂ
+ಶಿಶುಂಶಶಿಮುಖಂಸದಾ||೧||
+ದರ್ಶನಂಕೇವಲಂಯಸ್ಯ
+ಸುಖಂದಿವ್ಯಂಪ್ರಯಚ್ಛತಿ|
+ಅವರ್ಣನೀಯಲಾವಣ್ಯಂ
+ವ್ಯಾಸಂವಂದೇರವಿಪ್ರಭಮ್||೨||
+ತೇಜಸಾಬಾಲಮಾರ್ತಾಂಡಃ
+ಲಾವಣ್ಯೇನಚಮನ್ಮಥಃ|
+ನಿರ್ಜಿತೋಯೇನತಂವಂದೇ
+ವ್ಯಾಸಂಸುಸ್ಮಿತಸುಂದರಮ್||೩||
+ಸೃಷ್ಟಿಕರ್ತಾವಿಧಾತಾಽಸ್ಯ
+ಪುತ್ರೋಪೌತ್ರಶ್ಚಶಂಕರಃ|
+ಅನಾದಿನಿಧನಂವಂದೇ
+ತಂಬಾಲಂಬಾಲಭಾಸ್ಕರಮ್||೪||
+ಜಾತಾಮಾತ್ರೋಽಭಿವೃದ್ಧಶ್ಚ
+ವಟುರ್ದಿವ್ಯೋಬಭೂವಹ|
+ವಾಮನಃಕಾಶ್ಯಪೋಯದ್ವತ್
+ತಪಸ್ವಿಕುಲವರ್ಧನಃ||೫||
+ಭಕ್ತಾನಾಂಹೃದಯೇಸ್ಥಿತ್ವಾ
+ತಮೋಽಜ್ಞಾನಂವಿನಾಶಯತ್|
+ಬಾಲತಿಗ್ಮಾಂಶುಸಂಕಾಶಂ
+ವ್ಯಾಸಂವಂದೇಸತಾಂಪತಿಮ್||೬||
+ವಸಿಷ್ಠವಂಶಮಾರ್ತಾಂಡಂ
+ತಪಸ್ವಿಕುಲಮಂಡನಮ್|
+ಪರಾಶರಾತ್ಮಜಂವಂದೇ
+ವಾಸವೀನಂದನಂಸದಾ||೭||
+ಅಧ್ಯಯೇನವಿನೈವಾಯಂ
+ಸರ್ವಜ್ಞೋಜ್ಞಾನದಾಯಕಃ|
+ಕೇನಾಪಿನೈವವಿಜ್ಞೇಯಃ
+ತಂವಂದೇವಾಸವೀಸುತಮ್||೮||
+ಯನ್ನಾಮಕೀರ್ತಿತಂಪಾಪಂ
+ಹಂತಿತೂಲಮಿವಾನಿಲಃ|
+ತಂವಂದೇಮೋಹನಂವ್ಯಾಸಂ
+ಚಿದಾನಂದಪ್ರದಾಯಕಮ್||೯||
+ವ್ಯಾಸಸ್ಯೇಯಂಸ್ತುತಿರ್ನಿತ್ಯಂ
+ಪಠಿತಾಬಾಲರೂಪಿಣಃ|
+ವಿದ್ಯಾಂಬುದ್ಧಿಂದದಾತೀಶಃ
+ನಿರ್ಮಲಂಜ್ಞಾನಮೇವಚ||೧೦||
+|| ಇತಿಶ್ರೀಮದ್ಸುಧೀಂದ್ರತೀರ್ಥಕೃತಂ
+ಶ್ರೀಕಾಲಪ್ರಿಯೇಶಸ್ತೋತ್ರಂಸಂಪೂರ್ಣಮ್||
+
+## English (Roman transliteration)
+
+|| śrī kālapriyeśa stotram ||
+vidhīśamukhagīrvāṇa-
+yācanāphalamadbhutam|
+divyabhāsaṃ bhaje vyāsaṃ
+śiśuṃ śaśimukhaṃ sadā ||1||
+darśanaṃ kevalaṃ yasya
+sukhaṃ divyaṃ prayacchati |
+avarṇanīyalāvaṇyaṃ
+vyāsaṃ vaṃde raviprabham ||2||
+tejasā bālamārtāṃḍaḥ
+lāvaṇyena ca manmathaḥ |
+nirjito yena taṃ vaṃde
+vyāsaṃ susmitasuṃdaram ||3||
+sṛṣṭikartā vidhātā’sya
+putro pautraścaśaṃkaraḥ |
+anādinidhanaṃ vaṃde
+taṃ bālaṃ bālabhāskaram ||4||
+jātāmātro’bhivṛddhaśca
+vaṭurdivyo babhūva ha |
+vāmanaḥ kāśyapo yadvat
+tapasvikulavardhanaḥ ||5||
+bhaktānāṃ hṛdaye sthitvā
+tamo’jñānaṃ vināśayat |
+bālatigmāṃśusaṃkāśaṃ
+vyāsaṃ vaṃde satāṃ patim ||6||
+vasiṣṭha vaṃśamārtāṃḍaṃ
+tapasvikulamaṃḍanam |
+parāśarātmajaṃ vaṃde
+vāsavī naṃdanaṃ sadā ||7||
+adhyayena vinaivāyaṃ
+sarvajño jñānadāyakaḥ |
+kenāpi naiva vijñeyaḥ
+taṃ vaṃde vāsavīsutam ||8||
+yannāmakīrtitaṃ pāpaṃ
+haṃti tūlamivānilaḥ |
+taṃ vaṃde mohanaṃ vyāsaṃ
+cidānaṃda pradāyakam ||9||
+vyāsasyeyaṃ stutirnityaṃ
+paṭhitā bālarūpiṇaḥ |
+vidyāṃ buddhiṃ dadātīśaḥ
+nirmalaṃ jñānamevaca ||10||
+|| iti śrīmad sudhīṃdra tīrtha kṛtaṃ
+śrīkālapriyeśa stotraṃ saṃpūrṇam ||

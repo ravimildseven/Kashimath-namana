@@ -1,0 +1,86 @@
+# 59. Varadendra Stuti
+
+Source: https://app.kashimoolamath.org/namana/kannada/varadendra · https://app.kashimoolamath.org/namana/english/varadendra
+Archived Dec 27, 2026.
+
+## Kannada
+
+||ಶ್ರೀವರದೇಂದ್ರಾಷ್ಟಕಂ||
+ವೇದವೇದಾಂತಶಾಸ್ತ್ರಾರ್ಥ
+ತತ್ತ್ವಜ್ಞಂಭೂಸುರಾರ್ಚಿತಮ್|
+ಭುವನೇಂದ್ರಯತಿಚ್ಛಾತ್ರಂ
+ವರದೇಂದ್ರಂನಮಾಮ್ಯಹಮ್||೧||
+ಸರ್ವಶಾಸ್ತ್ರಪ್ರವಕ್ತಾರಂ
+ಸರ್ವವಿದ್ಯಾಮಹೋದಧಿಮ್|
+ನಿಗಮಾಗಮಶಾಸ್ತ್ರಜ್ಞಂ
+ಸತ್ಯಧರ್ಮಪ್ರಚಾರಕಮ್||೨||
+ತಪೋನಿಧಿಂವಿಷ್ಣುಭಕ್ತಂ
+ವ್ಯಾಸರಾಮಾರ್ಚನೇರತಮ್|
+ಶಾಂತಂದಾಂತಂಯೋಗಿವರ್ಯಂ
+ಸಜ್ಜನಾನಂದದಾಯಕಮ್||೩||
+ಸುಮುಖಂಸರ್ವಸುಹೃದಂ
+ದೀನಭಕ್ತಜನಾರ್ತಿಹಮ್|
+ಆನಂದದಂಸದಾನಂದಂ
+ಲೋಕಾನುಗ್ರಹದೀಕ್ಷಿತಮ್||೪||
+ದ್ವೈತವೈಷ್ಣವಸಿದ್ಧಾಂತ
+ಸ್ಥಾಪಕಂತತ್ವಬೋಧಕಮ್|
+ಸದ್ಧರ್ಮಬೋಧಾಚರಣೈ-
+ರ್ಜ್ಞಾನದಾನಪರಂಗುರುಮ್||೫||
+ಹೃಷ್ಟಂಪುಷ್ಟಂಸುಂದರಾಂಗಂ
+ಪೂರ್ಣಚಂದ್ರನಿಭಾನನಮ್|
+ಲೋಕಾನಾಮಿಷ್ಟದಂ-
+ಕಷ್ಟಹರಂಭಕ್ತಜನಪ್ರಿಯಮ್||೬||
+ಯತೀಂದ್ರಂಪ್ರಣತಾರ್ತಿಘ್ನಂ
+ವಿದ್ವಜ್ಜನಸಮಾದೃತಮ್|
+ರಾಜರಾಜಾರ್ಚಿತಪದಂ
+ಯಂತ್ರತಂತ್ರಕಲಾವಿದಮ್||೭||
+ಶ್ರೀವೇದವ್ಯಾಸಪಾದಾಬ್ಜ
+ಭೃಂಗಂಸದ್ಗುಣವಾರಿಧಿಮ್|
+ವರದೇಂದ್ರಗುರುಂವಂದೇ
+ಯತಿಶ್ರೇಷ್ಠಂದಯಾನಿಧಿಮ್||೮||
+ವರದೇಂದ್ರಸ್ತುತಿರಿಯಂ
+ಪಠತಾಂಪಾಪನಾಶಿನೀ|
+ನಿರ್ಮಿತಾಪದ್ಮನಾಭೇನ
+ಭಕ್ತ್ಯಾಸರ್ವಾರ್ಥಸಿದ್ಧಿದಾ||೯||
+|| ಇತಿಶ್ರೀವರದೇಂದ್ರಾಷ್ಟಕಂಸಂಪೂರ್ಣಮ್||
+
+## English (Roman transliteration)
+
+||śrīvaradeṃdrāṣṭakaṃ ||
+vedavedāṃtaśāstrārtha
+tattvajñaṃ bhūsurārcitam |
+bhuvaneṃdrayaticchātraṃ
+varadeṃdraṃ namāmyaham ||1||
+sarvaśāstrapravaktāraṃ
+sarvavidyāmahodadhim |
+nigamāgamaśāstrajñaṃ
+satyadharmapracārakam ||2||
+taponidhiṃ viṣṇubhaktaṃ
+vyāsarāmārcaneratam |
+śāṃtaṃ dāṃtaṃ yogivaryaṃ
+sajjanānaṃdadāyakam ||3||
+sumukhaṃ sarvasuhṛdaṃ
+dīnabhaktajanārtiham |
+ānaṃdadaṃ sadānaṃdaṃ
+lokānugrahadīkṣitam ||4||
+dvaitavaiṣṇavasiddhāṃta
+sthāpakaṃ tatvabodhakam |
+saddharmabodhācaraṇai-
+rjñānadānaparaṃ gurum ||5||
+hṛṣṭaṃ puṣṭaṃ suṃdarāṃgaṃ
+pūrṇacaṃdranibhānanam |
+lokānāmiṣṭadaṃ -
+kaṣṭaharaṃ bhaktajanapriyam ||6||
+yatīṃdraṃ praṇatārtighnaṃ
+vidvajjanasamādṛtam |
+rājarājārcitapadaṃ
+yaṃtrataṃtra kalāvidam ||7||
+śrīvedavyāsapādābja
+bhṛṃgaṃ sadguṇavāridhim |
+varadeṃdraguruṃvaṃde
+yatiśreṣṭhaṃ dayānidhim ||8||
+varadeṃdra stutiriyaṃ
+paṭhatāṃ pāpanāśinī|
+nirmitāpadmanābhena
+bhaktyāsarvārthasiddhidā||9||
+|| itiśrīvaradeṃdrāṣṭakaṃ saṃpūrṇam||
